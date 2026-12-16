@@ -1,0 +1,358 @@
+    /* ====== ОБЩИЕ АНИМАЦИИ ====== */
+    @keyframes fadeInUp {
+        from { opacity: 0; transform: translateY(20px); }
+        to { opacity: 1; transform: translateY(0); }
+    }
+    @keyframes glowPulse {
+        0%, 100% { box-shadow: 0 0 20px rgba(0,255,156,.2), inset 0 0 20px rgba(0,255,156,.05); }
+        50% { box-shadow: 0 0 40px rgba(0,255,156,.4), inset 0 0 30px rgba(0,255,156,.1); }
+    }
+    @keyframes shimmer {
+        0% { background-position: -200% 0; }
+        100% { background-position: 200% 0; }
+    }
+
+    /* ====== LAYOUT ====== */
+    .results-wrap {
+        max-width: 1200px;
+        margin: 0 auto;
+        padding: 20px;
+        position: relative;
+        z-index: 3;
+        animation: fadeInUp 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    /* ====== ЗАГОЛОВОК ====== */
+    .results-header {
+        text-align: center;
+        margin-bottom: 32px;
+    }
+    .results-header .h-sub {
+        font-size: 12px;
+        letter-spacing: 4px;
+        color: var(--muted);
+        margin-bottom: 8px;
+    }
+    .results-header .h-title {
+        font-family: 'Russo One', sans-serif;
+        font-size: 36px;
+        background: linear-gradient(90deg, #fff 0%, var(--accent) 50%, var(--accent-2) 100%);
+        -webkit-background-clip: text;
+        background-clip: text;
+        color: transparent;
+        text-shadow: 0 0 40px rgba(0,255,156,.3);
+        margin: 0;
+        letter-spacing: 2px;
+    }
+
+    /* ====== ЛИЧНЫЙ РЕЗУЛЬТАТ ====== */
+    .personal-card {
+        position: relative;
+        background: linear-gradient(135deg, rgba(20,28,40,.9), rgba(10,15,20,.95));
+        border: 1px solid rgba(0,255,156,.3);
+        border-radius: 20px;
+        padding: 28px;
+        margin-bottom: 32px;
+        backdrop-filter: blur(20px);
+        animation: glowPulse 4s ease-in-out infinite;
+        overflow: hidden;
+    }
+    .personal-card::before {
+        content: "";
+        position: absolute;
+        top: 0; left: 0; right: 0; height: 2px;
+        background: linear-gradient(90deg, transparent, var(--accent), var(--accent-2), transparent);
+        background-size: 200% 100%;
+        animation: shimmer 3s linear infinite;
+    }
+    .personal-card-header {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 12px;
+        margin-bottom: 24px;
+    }
+    .personal-card-header .icon {
+        font-size: 28px;
+        filter: drop-shadow(0 0 10px var(--accent));
+    }
+    .personal-card-header .title {
+        font-family: 'Russo One', sans-serif;
+        font-size: 18px;
+        color: var(--text);
+        letter-spacing: 3px;
+        text-transform: uppercase;
+    }
+    .personal-stats {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 16px;
+        text-align: center;
+    }
+    .p-stat {
+        padding: 16px;
+        background: rgba(5,7,10,.6);
+        border: 1px solid var(--line);
+        border-radius: 12px;
+        transition: .3s;
+    }
+    .p-stat:hover {
+        border-color: var(--accent);
+        transform: translateY(-2px);
+        box-shadow: 0 8px 24px rgba(0,0,0,.4);
+    }
+    .p-stat .label {
+        font-size: 10px;
+        letter-spacing: 2px;
+        color: var(--muted);
+        text-transform: uppercase;
+        margin-bottom: 8px;
+    }
+    .p-stat .value {
+        font-family: 'Russo One', sans-serif;
+        font-size: 32px;
+        color: var(--text);
+    }
+    .p-stat .value.rank { color: var(--accent); text-shadow: 0 0 15px rgba(0,255,156,.5); }
+    .p-stat .value.code { color: var(--accent-2); text-shadow: 0 0 15px rgba(0,229,255,.5); }
+    .p-stat .value.sport { color: var(--violet); text-shadow: 0 0 15px rgba(179,136,255,.5); }
+    .p-stat .value.total { color: var(--amber); text-shadow: 0 0 15px rgba(255,179,71,.5); }
+
+    /* ====== ТАБЛИЦА ЛИДЕРОВ ====== */
+    .leaderboard-panel {
+        background: linear-gradient(135deg, rgba(20,28,40,.85), rgba(10,15,20,.9));
+        border: 1px solid var(--line);
+        border-radius: 16px;
+        overflow: hidden;
+        backdrop-filter: blur(10px);
+    }
+    .lb-header {
+        padding: 16px 24px;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        border-bottom: 1px solid var(--line);
+        background: linear-gradient(90deg, rgba(0,255,156,.06), transparent);
+    }
+    .lb-header .tag {
+        font-size: 11px;
+        letter-spacing: 3px;
+        color: var(--accent);
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        font-weight: 600;
+    }
+    .lb-header .tag::before {
+        content: "";
+        width: 8px; height: 8px;
+        border-radius: 50%;
+        background: var(--accent);
+        box-shadow: 0 0 10px var(--accent);
+    }
+
+    .lb-table-wrap {
+        overflow-x: auto;
+    }
+    .lb-table {
+        width: 100%;
+        border-collapse: collapse;
+        font-size: 13px;
+    }
+    .lb-table thead th {
+        text-align: left;
+        padding: 14px 20px;
+        font-size: 10px;
+        letter-spacing: 2px;
+        color: var(--muted);
+        text-transform: uppercase;
+        border-bottom: 1px solid var(--line-2);
+        background: rgba(0,0,0,.2);
+        position: sticky;
+        top: 0;
+        z-index: 10;
+    }
+    .lb-table tbody tr {
+        transition: .25s;
+        border-bottom: 1px solid var(--line);
+    }
+    .lb-table tbody tr:hover {
+        background: rgba(0,255,156,.04);
+    }
+    .lb-table tbody tr.is-me {
+        background: rgba(0,255,156,.08);
+        border-left: 3px solid var(--accent);
+    }
+    .lb-table tbody td {
+        padding: 16px 20px;
+        vertical-align: middle;
+    }
+
+    /* Медали */
+    .medal {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        width: 36px;
+        height: 36px;
+        border-radius: 10px;
+        font-family: 'Russo One', sans-serif;
+        font-size: 16px;
+        font-weight: 400;
+    }
+    .medal.gold {
+        background: linear-gradient(135deg, rgba(255,215,0,.2), rgba(255,179,71,.1));
+        border: 1px solid #ffd700;
+        color: #ffd700;
+        box-shadow: 0 0 15px rgba(255,215,0,.4), inset 0 0 10px rgba(255,215,0,.2);
+        text-shadow: 0 0 8px rgba(255,215,0,.6);
+    }
+    .medal.silver {
+        background: linear-gradient(135deg, rgba(192,192,192,.2), rgba(169,169,169,.1));
+        border: 1px solid #c0c0c0;
+        color: #e0e0e0;
+        box-shadow: 0 0 15px rgba(192,192,192,.3), inset 0 0 10px rgba(192,192,192,.15);
+    }
+    .medal.bronze {
+        background: linear-gradient(135deg, rgba(205,127,50,.2), rgba(184,115,51,.1));
+        border: 1px solid #cd7f32;
+        color: #cd7f32;
+        box-shadow: 0 0 15px rgba(205,127,50,.3), inset 0 0 10px rgba(205,127,50,.15);
+    }
+    .medal.regular {
+        background: rgba(255,255,255,.03);
+        border: 1px solid var(--line-2);
+        color: var(--muted);
+    }
+
+    /* Данные в таблице */
+    .participant-name {
+        font-weight: 600;
+        color: var(--text);
+        font-size: 14px;
+    }
+    .participant-team {
+        font-size: 11px;
+        color: var(--muted);
+        margin-top: 2px;
+        letter-spacing: 1px;
+    }
+    .score-val {
+        font-family: 'JetBrains Mono', monospace;
+        font-weight: 700;
+        font-size: 14px;
+    }
+    .score-val.code { color: var(--accent-2); }
+    .score-val.sport { color: var(--violet); }
+    .score-val.total {
+        color: var(--amber);
+        font-size: 16px;
+        text-shadow: 0 0 10px rgba(255,179,71,.4);
+    }
+    .you-badge {
+        display: inline-block;
+        font-size: 9px;
+        letter-spacing: 2px;
+        color: var(--bg-0);
+        background: var(--accent);
+        padding: 2px 6px;
+        border-radius: 4px;
+        margin-left: 8px;
+        font-weight: 700;
+        vertical-align: middle;
+        box-shadow: 0 0 8px var(--accent);
+    }
+
+    /* ====== ДЕЙСТВИЯ ====== */
+    .results-actions {
+        display: flex;
+        justify-content: center;
+        gap: 16px;
+        margin-top: 32px;
+        flex-wrap: wrap;
+    }
+    .btn-result {
+        padding: 14px 32px;
+        font-size: 12px;
+        letter-spacing: 3px;
+        border-radius: 10px;
+        font-weight: 700;
+        cursor: pointer;
+        transition: .3s;
+        font-family: inherit;
+        text-transform: uppercase;
+        border: 1px solid;
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        text-decoration: none;
+    }
+    .btn-result.primary {
+        background: linear-gradient(135deg, var(--accent), #00d98a);
+        border-color: var(--accent);
+        color: var(--bg-0);
+        box-shadow: 0 8px 24px rgba(0,255,156,.3);
+    }
+    .btn-result.primary:hover {
+        box-shadow: 0 12px 32px rgba(0,255,156,.5);
+        transform: translateY(-2px);
+    }
+    .btn-result.ghost {
+        background: transparent;
+        border-color: var(--line-2);
+        color: var(--text);
+    }
+    .btn-result.ghost:hover {
+        border-color: var(--danger);
+        color: var(--danger);
+        background: rgba(255,59,107,.05);
+    }
+
+    /* ====== ПУСТОЕ СОСТОЯНИЕ ====== */
+    .empty-state {
+        text-align: center;
+        padding: 60px 20px;
+        color: var(--muted);
+    }
+    .empty-state .icon {
+        font-size: 48px;
+        margin-bottom: 16px;
+        opacity: .3;
+    }
+
+    /* ====== АДАПТИВ ====== */
+    @media (max-width: 768px) {
+        .results-wrap { padding: 16px; }
+        .results-header .h-title { font-size: 28px; }
+        .personal-stats { grid-template-columns: repeat(2, 1fr); }
+        .p-stat .value { font-size: 24px; }
+        .lb-table thead { display: none; }
+        .lb-table tbody tr {
+            display: block;
+            padding: 16px;
+            margin-bottom: 12px;
+            background: rgba(5,7,10,.5);
+            border: 1px solid var(--line);
+            border-radius: 12px;
+        }
+        .lb-table tbody tr.is-me {
+            border-left: none;
+            border: 1px solid var(--accent);
+            box-shadow: 0 0 15px rgba(0,255,156,.15);
+        }
+        .lb-table tbody td {
+            display: flex;
+            justify-content: space-between;
+            padding: 6px 0;
+            border-bottom: 1px dashed var(--line);
+        }
+        .lb-table tbody td:last-child { border-bottom: none; }
+        .lb-table tbody td::before {
+            content: attr(data-label);
+            font-size: 9px;
+            letter-spacing: 2px;
+            color: var(--muted);
+            text-transform: uppercase;
+            font-weight: 600;
+        }
+    }
