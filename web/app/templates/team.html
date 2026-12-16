@@ -64,10 +64,6 @@
 
             <div class="col-head">
                 <div class="tag">💻 РЕДАКТОР</div>
-                <div style="display:flex;gap:4px">
-                    <button class="tool-btn" onclick="clearCode()" title="Очистить">🗑</button>
-                    <button class="tool-btn" onclick="loadTemplate()" title="Шаблон">📄</button>
-                </div>
             </div>
 
             <div class="editor-wrap">
@@ -75,6 +71,7 @@
                     <div class="editor-toolbar-left">
                         <span>solution.py</span>
                         <span id="code-lines">0 строк</span>
+                        <span id="save-status">Ctrl+S — сохранить</span>
                         <span style="color:var(--muted);font-size:9px">· Ctrl+Space</span>
                     </div>
                 </div>
@@ -114,17 +111,12 @@
         </div>
     </div>
 
-    <!-- ====== СПИСОК ЗАДАЧ ====== -->
-    <div class="tasks-bar">
+    <div class="tasks-bar" style="display:none">
         <div class="tasks-bar-head">
             <div class="tag">ЗАДАЧИ</div>
             <span class="badge" id="tasks-count">0</span>
         </div>
-        <div class="tasks-list" id="tasks-list">
-            <div class="statement-empty" style="padding:10px;width:100%">
-                <div>⟳ Загрузка...</div>
-            </div>
-        </div>
+        <div class="tasks-list" id="tasks-list"></div>
     </div>
 </div>
 
@@ -136,9 +128,9 @@
 </div>
 
 <!-- Тост вердикта -->
-<div class="verdict-toast" id="verdict-toast" onclick="closeVerdict()">
+<div class="verdict-toast" id="verdict-toast">
     <button class="verdict-close" onclick="event.stopPropagation(); closeVerdict()" title="Закрыть">×</button>
-    <div class="verdict-head">
+    <div class="verdict-head" id="verdict-drag-handle" title="Перетащите, чтобы переместить результат">
         <span class="verdict-badge" id="verdict-badge">OK</span>
         <span class="verdict-score" id="verdict-score">0 / 0</span>
     </div>

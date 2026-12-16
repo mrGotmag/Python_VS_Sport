@@ -1,7 +1,7 @@
 [
   {
-    "id": "6",
-    "title": "Точки в кольце",
+    "id": "11",
+    "title": "Степень числа",
     "status": "partial",
     "score": 0,
     "total": 50,
@@ -10,221 +10,221 @@
         "id": 1,
         "status": "fail",
         "reason": "wrong output",
-        "expected": "12\n",
-        "got": "",
+        "expected": "1\n",
+        "got": "sda3\n",
         "points": 0,
         "max_points": 1,
-        "time_ms": 5.455834999884246,
-        "memory_mb": 25.9609375
+        "time_ms": 4.79470999998739,
+        "memory_mb": 26.49609375
       },
       {
         "id": 2,
         "status": "fail",
         "reason": "wrong output",
-        "expected": "28\n",
-        "got": "",
+        "expected": "2\n",
+        "got": "sda5\n",
         "points": 0,
         "max_points": 1,
-        "time_ms": 5.455834999884246,
-        "memory_mb": 25.9609375
+        "time_ms": 4.79470999998739,
+        "memory_mb": 26.49609375
       },
       {
         "id": 3,
         "status": "fail",
         "reason": "wrong output",
-        "expected": "20\n",
-        "got": "",
+        "expected": "2\n",
+        "got": "sda6\n",
         "points": 0,
         "max_points": 1,
-        "time_ms": 5.455834999884246,
-        "memory_mb": 25.9609375
+        "time_ms": 4.79470999998739,
+        "memory_mb": 26.49609375
       },
       {
         "id": 4,
         "status": "fail",
         "reason": "wrong output",
-        "expected": "40\n",
-        "got": "",
+        "expected": "2\n",
+        "got": "sda7\n",
         "points": 0,
         "max_points": 1,
-        "time_ms": 5.455834999884246,
-        "memory_mb": 25.9609375
+        "time_ms": 4.79470999998739,
+        "memory_mb": 26.49609375
       },
       {
         "id": 5,
         "status": "fail",
         "reason": "wrong output",
-        "expected": "72\n",
-        "got": "",
+        "expected": "3\n",
+        "got": "sda9\n",
         "points": 0,
         "max_points": 1,
-        "time_ms": 5.455834999884246,
-        "memory_mb": 25.9609375
+        "time_ms": 4.79470999998739,
+        "memory_mb": 26.49609375
       },
       {
         "id": 6,
         "status": "fail",
         "reason": "wrong output",
-        "expected": "56\n",
-        "got": "",
+        "expected": "3\n",
+        "got": "sda12\n",
         "points": 0,
         "max_points": 2,
-        "time_ms": 5.455834999884246,
-        "memory_mb": 25.9609375
+        "time_ms": 4.79470999998739,
+        "memory_mb": 26.49609375
       },
       {
         "id": 7,
         "status": "fail",
         "reason": "wrong output",
-        "expected": "68\n",
-        "got": "",
+        "expected": "3\n",
+        "got": "sda15\n",
         "points": 0,
         "max_points": 2,
-        "time_ms": 5.455834999884246,
-        "memory_mb": 25.9609375
+        "time_ms": 4.79470999998739,
+        "memory_mb": 26.49609375
       },
       {
         "id": 8,
         "status": "fail",
         "reason": "wrong output",
-        "expected": "128\n",
-        "got": "",
+        "expected": "4\n",
+        "got": "sda17\n",
         "points": 0,
         "max_points": 2,
-        "time_ms": 5.455834999884246,
-        "memory_mb": 25.9609375
+        "time_ms": 4.79470999998739,
+        "memory_mb": 26.49609375
       },
       {
         "id": 9,
         "status": "fail",
         "reason": "wrong output",
-        "expected": "292\n",
-        "got": "",
+        "expected": "4\n",
+        "got": "sda25\n",
         "points": 0,
         "max_points": 2,
-        "time_ms": 5.455834999884246,
-        "memory_mb": 25.9609375
+        "time_ms": 4.79470999998739,
+        "memory_mb": 26.49609375
       },
       {
         "id": 10,
         "status": "fail",
         "reason": "wrong output",
-        "expected": "172\n",
-        "got": "",
+        "expected": "4\n",
+        "got": "sda31\n",
         "points": 0,
         "max_points": 2,
-        "time_ms": 5.455834999884246,
-        "memory_mb": 25.9609375
+        "time_ms": 4.79470999998739,
+        "memory_mb": 26.49609375
       },
       {
         "id": 11,
         "status": "fail",
         "reason": "wrong output",
-        "expected": "516\n",
-        "got": "",
+        "expected": "5\n",
+        "got": "sda33\n",
         "points": 0,
         "max_points": 3,
-        "time_ms": 5.455834999884246,
-        "memory_mb": 25.9609375
+        "time_ms": 4.79470999998739,
+        "memory_mb": 26.49609375
       },
       {
         "id": 12,
         "status": "fail",
         "reason": "wrong output",
-        "expected": "952\n",
-        "got": "",
+        "expected": "5\n",
+        "got": "sda63\n",
         "points": 0,
         "max_points": 3,
-        "time_ms": 5.455834999884246,
-        "memory_mb": 25.9609375
+        "time_ms": 4.79470999998739,
+        "memory_mb": 26.49609375
       },
       {
         "id": 13,
         "status": "fail",
         "reason": "wrong output",
-        "expected": "1264\n",
-        "got": "",
+        "expected": "6\n",
+        "got": "sda65\n",
         "points": 0,
         "max_points": 3,
-        "time_ms": 5.455834999884246,
-        "memory_mb": 25.9609375
+        "time_ms": 4.79470999998739,
+        "memory_mb": 26.49609375
       },
       {
         "id": 14,
         "status": "fail",
         "reason": "wrong output",
-        "expected": "1576\n",
-        "got": "",
+        "expected": "6\n",
+        "got": "sda100\n",
         "points": 0,
         "max_points": 3,
-        "time_ms": 5.455834999884246,
-        "memory_mb": 25.9609375
+        "time_ms": 4.79470999998739,
+        "memory_mb": 26.49609375
       },
       {
         "id": 15,
         "status": "fail",
         "reason": "wrong output",
-        "expected": "5904\n",
-        "got": "",
+        "expected": "7\n",
+        "got": "sda255\n",
         "points": 0,
         "max_points": 3,
-        "time_ms": 5.455834999884246,
-        "memory_mb": 25.9609375
+        "time_ms": 4.79470999998739,
+        "memory_mb": 26.49609375
       },
       {
         "id": 16,
         "status": "fail",
         "reason": "wrong output",
-        "expected": "9840\n",
-        "got": "",
+        "expected": "8\n",
+        "got": "sda500\n",
         "points": 0,
         "max_points": 4,
-        "time_ms": 5.455834999884246,
-        "memory_mb": 25.9609375
+        "time_ms": 4.79470999998739,
+        "memory_mb": 26.49609375
       },
       {
         "id": 17,
         "status": "fail",
         "reason": "wrong output",
-        "expected": "20140\n",
-        "got": "",
+        "expected": "9\n",
+        "got": "sda1023\n",
         "points": 0,
         "max_points": 4,
-        "time_ms": 5.455834999884246,
-        "memory_mb": 25.9609375
+        "time_ms": 4.79470999998739,
+        "memory_mb": 26.49609375
       },
       {
         "id": 18,
         "status": "fail",
         "reason": "wrong output",
-        "expected": "125660\n",
-        "got": "",
+        "expected": "13\n",
+        "got": "sda10000\n",
         "points": 0,
         "max_points": 4,
-        "time_ms": 5.455834999884246,
-        "memory_mb": 25.9609375
+        "time_ms": 4.79470999998739,
+        "memory_mb": 26.49609375
       },
       {
         "id": 19,
         "status": "fail",
         "reason": "wrong output",
-        "expected": "502672\n",
-        "got": "",
+        "expected": "19\n",
+        "got": "sda1000000\n",
         "points": 0,
         "max_points": 4,
-        "time_ms": 5.455834999884246,
-        "memory_mb": 25.9609375
+        "time_ms": 4.79470999998739,
+        "memory_mb": 26.49609375
       },
       {
         "id": 20,
         "status": "fail",
         "reason": "wrong output",
-        "expected": "2356228\n",
-        "got": "",
+        "expected": "29\n",
+        "got": "sda999999999\n",
         "points": 0,
         "max_points": 4,
-        "time_ms": 5.455834999884246,
-        "memory_mb": 25.9609375
+        "time_ms": 4.79470999998739,
+        "memory_mb": 26.49609375
       }
     ],
     "error": null,

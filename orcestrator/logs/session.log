@@ -442,3 +442,891 @@
 2026-11-19 21:57:19 [MainProcess] [INFO] ИТОГО: 0/50 баллов
 2026-11-19 21:57:19 [MainProcess] [INFO] Задач решено полностью: 0/1
 2026-11-19 21:57:19 [MainProcess] [INFO] Отчёт сохранён в C:\Users\user\PycharmProjects\Contest\orcestrator\logs\report.json
+2026-12-17 00:55:18 [MainProcess] [INFO] Старт: 1 задач, 8 воркеров
+2026-12-17 00:55:18 [MainProcess] [INFO] Параллельная проверка: 1 задач, 8 воркеров
+2026-12-17 00:55:18 [SpawnProcess-1] [INFO] --- Задача 11: начало проверки (tasks\11)
+2026-12-17 00:55:18 [SpawnProcess-1] [INFO] Задача 11: 20 тестов, максимум 50 баллов, лимиты: 1.0s / 256 МБ
+2026-12-17 00:55:18 [SpawnProcess-1] [DEBUG] Задача 11: код решения — 49 символов, 3 строк
+2026-12-17 00:55:18 [SpawnProcess-1] [WARNING] isolated=True не поддерживается на Windows, откат на последовательный прогон
+2026-12-17 00:55:18 [SpawnProcess-1] [INFO] Тест #1: rc=0, time=4.6ms, mem=25.9MB
+2026-12-17 00:55:18 [SpawnProcess-1] [INFO] Тест #2: rc=0, time=4.6ms, mem=25.9MB
+2026-12-17 00:55:18 [SpawnProcess-1] [INFO] Тест #3: rc=0, time=4.6ms, mem=25.9MB
+2026-12-17 00:55:18 [SpawnProcess-1] [INFO] Тест #4: rc=0, time=4.6ms, mem=25.9MB
+2026-12-17 00:55:18 [SpawnProcess-1] [INFO] Тест #5: rc=0, time=4.6ms, mem=25.9MB
+2026-12-17 00:55:18 [SpawnProcess-1] [INFO] Тест #6: rc=0, time=4.6ms, mem=25.9MB
+2026-12-17 00:55:18 [SpawnProcess-1] [INFO] Тест #7: rc=0, time=4.6ms, mem=25.9MB
+2026-12-17 00:55:18 [SpawnProcess-1] [INFO] Тест #8: rc=0, time=4.6ms, mem=25.9MB
+2026-12-17 00:55:18 [SpawnProcess-1] [INFO] Тест #9: rc=0, time=4.6ms, mem=25.9MB
+2026-12-17 00:55:18 [SpawnProcess-1] [INFO] Тест #10: rc=0, time=4.6ms, mem=25.9MB
+2026-12-17 00:55:18 [SpawnProcess-1] [INFO] Тест #11: rc=0, time=4.6ms, mem=25.9MB
+2026-12-17 00:55:18 [SpawnProcess-1] [INFO] Тест #12: rc=0, time=4.6ms, mem=25.9MB
+2026-12-17 00:55:18 [SpawnProcess-1] [INFO] Тест #13: rc=0, time=4.6ms, mem=25.9MB
+2026-12-17 00:55:18 [SpawnProcess-1] [INFO] Тест #14: rc=0, time=4.6ms, mem=25.9MB
+2026-12-17 00:55:18 [SpawnProcess-1] [INFO] Тест #15: rc=0, time=4.6ms, mem=25.9MB
+2026-12-17 00:55:18 [SpawnProcess-1] [INFO] Тест #16: rc=0, time=4.6ms, mem=25.9MB
+2026-12-17 00:55:18 [SpawnProcess-1] [INFO] Тест #17: rc=0, time=4.6ms, mem=25.9MB
+2026-12-17 00:55:18 [SpawnProcess-1] [INFO] Тест #18: rc=0, time=4.6ms, mem=25.9MB
+2026-12-17 00:55:18 [SpawnProcess-1] [INFO] Тест #19: rc=0, time=4.6ms, mem=25.9MB
+2026-12-17 00:55:18 [SpawnProcess-1] [INFO] Тест #20: rc=0, time=4.6ms, mem=25.9MB
+2026-12-17 00:55:18 [SpawnProcess-1] [INFO] Задача 11: тест #1 FAIL (wrong output)
+2026-12-17 00:55:18 [SpawnProcess-1] [INFO] Задача 11: тест #2 FAIL (wrong output)
+2026-12-17 00:55:18 [SpawnProcess-1] [INFO] Задача 11: тест #3 FAIL (wrong output)
+2026-12-17 00:55:18 [SpawnProcess-1] [INFO] Задача 11: тест #4 FAIL (wrong output)
+2026-12-17 00:55:18 [SpawnProcess-1] [INFO] Задача 11: тест #5 FAIL (wrong output)
+2026-12-17 00:55:18 [SpawnProcess-1] [INFO] Задача 11: тест #6 FAIL (wrong output)
+2026-12-17 00:55:18 [SpawnProcess-1] [INFO] Задача 11: тест #7 FAIL (wrong output)
+2026-12-17 00:55:18 [SpawnProcess-1] [INFO] Задача 11: тест #8 FAIL (wrong output)
+2026-12-17 00:55:18 [SpawnProcess-1] [INFO] Задача 11: тест #9 FAIL (wrong output)
+2026-12-17 00:55:18 [SpawnProcess-1] [INFO] Задача 11: тест #10 FAIL (wrong output)
+2026-12-17 00:55:18 [SpawnProcess-1] [INFO] Задача 11: тест #11 FAIL (wrong output)
+2026-12-17 00:55:18 [SpawnProcess-1] [INFO] Задача 11: тест #12 FAIL (wrong output)
+2026-12-17 00:55:18 [SpawnProcess-1] [INFO] Задача 11: тест #13 FAIL (wrong output)
+2026-12-17 00:55:18 [SpawnProcess-1] [INFO] Задача 11: тест #14 FAIL (wrong output)
+2026-12-17 00:55:18 [SpawnProcess-1] [INFO] Задача 11: тест #15 FAIL (wrong output)
+2026-12-17 00:55:18 [SpawnProcess-1] [INFO] Задача 11: тест #16 FAIL (wrong output)
+2026-12-17 00:55:18 [SpawnProcess-1] [INFO] Задача 11: тест #17 FAIL (wrong output)
+2026-12-17 00:55:18 [SpawnProcess-1] [INFO] Задача 11: тест #18 FAIL (wrong output)
+2026-12-17 00:55:18 [SpawnProcess-1] [INFO] Задача 11: тест #19 FAIL (wrong output)
+2026-12-17 00:55:18 [SpawnProcess-1] [INFO] Задача 11: тест #20 FAIL (wrong output)
+2026-12-17 00:55:18 [SpawnProcess-1] [INFO] Задача 11: итог 0/50 (partial)
+2026-12-17 00:55:18 [MainProcess] [INFO] 
+2026-12-17 00:55:18 [MainProcess] [INFO] === Задача 11: Степень числа ===
+2026-12-17 00:55:18 [MainProcess] [INFO] [FAIL] #1: wrong output expected '1\n', got 'sda3\n'
+2026-12-17 00:55:18 [MainProcess] [INFO] [FAIL] #2: wrong output expected '2\n', got 'sda5\n'
+2026-12-17 00:55:18 [MainProcess] [INFO] [FAIL] #3: wrong output expected '2\n', got 'sda6\n'
+2026-12-17 00:55:18 [MainProcess] [INFO] [FAIL] #4: wrong output expected '2\n', got 'sda7\n'
+2026-12-17 00:55:18 [MainProcess] [INFO] [FAIL] #5: wrong output expected '3\n', got 'sda9\n'
+2026-12-17 00:55:18 [MainProcess] [INFO] [FAIL] #6: wrong output expected '3\n', got 'sda12\n'
+2026-12-17 00:55:18 [MainProcess] [INFO] [FAIL] #7: wrong output expected '3\n', got 'sda15\n'
+2026-12-17 00:55:18 [MainProcess] [INFO] [FAIL] #8: wrong output expected '4\n', got 'sda17\n'
+2026-12-17 00:55:18 [MainProcess] [INFO] [FAIL] #9: wrong output expected '4\n', got 'sda25\n'
+2026-12-17 00:55:18 [MainProcess] [INFO] [FAIL] #10: wrong output expected '4\n', got 'sda31\n'
+2026-12-17 00:55:18 [MainProcess] [INFO] [FAIL] #11: wrong output expected '5\n', got 'sda33\n'
+2026-12-17 00:55:18 [MainProcess] [INFO] [FAIL] #12: wrong output expected '5\n', got 'sda63\n'
+2026-12-17 00:55:18 [MainProcess] [INFO] [FAIL] #13: wrong output expected '6\n', got 'sda65\n'
+2026-12-17 00:55:18 [MainProcess] [INFO] [FAIL] #14: wrong output expected '6\n', got 'sda100\n'
+2026-12-17 00:55:18 [MainProcess] [INFO] [FAIL] #15: wrong output expected '7\n', got 'sda255\n'
+2026-12-17 00:55:18 [MainProcess] [INFO] [FAIL] #16: wrong output expected '8\n', got 'sda500\n'
+2026-12-17 00:55:18 [MainProcess] [INFO] [FAIL] #17: wrong output expected '9\n', got 'sda1023\n'
+2026-12-17 00:55:18 [MainProcess] [INFO] [FAIL] #18: wrong output expected '13\n', got 'sda10000\n'
+2026-12-17 00:55:18 [MainProcess] [INFO] [FAIL] #19: wrong output expected '19\n', got 'sda1000000\n'
+2026-12-17 00:55:18 [MainProcess] [INFO] [FAIL] #20: wrong output expected '29\n', got 'sda999999999\n'
+2026-12-17 00:55:18 [MainProcess] [INFO] Результат: 0/50
+2026-12-17 00:55:18 [MainProcess] [INFO] 
+2026-12-17 00:55:18 [MainProcess] [INFO] ИТОГО: 0/50 баллов
+2026-12-17 00:55:18 [MainProcess] [INFO] Задач решено полностью: 0/1
+2026-12-17 00:55:18 [MainProcess] [INFO] Отчёт сохранён в P:\PycharmProjects\Python_VS_Sport\orcestrator\logs\report.json
+2026-12-17 00:55:26 [MainProcess] [INFO] Старт: 1 задач, 8 воркеров
+2026-12-17 00:55:26 [MainProcess] [INFO] Параллельная проверка: 1 задач, 8 воркеров
+2026-12-17 00:55:26 [SpawnProcess-1] [INFO] --- Задача 11: начало проверки (tasks\11)
+2026-12-17 00:55:26 [SpawnProcess-1] [INFO] Задача 11: 20 тестов, максимум 50 баллов, лимиты: 1.0s / 256 МБ
+2026-12-17 00:55:26 [SpawnProcess-1] [DEBUG] Задача 11: код решения — 49 символов, 3 строк
+2026-12-17 00:55:26 [SpawnProcess-1] [WARNING] isolated=True не поддерживается на Windows, откат на последовательный прогон
+2026-12-17 00:55:26 [SpawnProcess-1] [INFO] Тест #1: rc=0, time=4.6ms, mem=25.8MB
+2026-12-17 00:55:26 [SpawnProcess-1] [INFO] Тест #2: rc=0, time=4.6ms, mem=25.8MB
+2026-12-17 00:55:26 [SpawnProcess-1] [INFO] Тест #3: rc=0, time=4.6ms, mem=25.8MB
+2026-12-17 00:55:26 [SpawnProcess-1] [INFO] Тест #4: rc=0, time=4.6ms, mem=25.8MB
+2026-12-17 00:55:26 [SpawnProcess-1] [INFO] Тест #5: rc=0, time=4.6ms, mem=25.8MB
+2026-12-17 00:55:26 [SpawnProcess-1] [INFO] Тест #6: rc=0, time=4.6ms, mem=25.8MB
+2026-12-17 00:55:26 [SpawnProcess-1] [INFO] Тест #7: rc=0, time=4.6ms, mem=25.8MB
+2026-12-17 00:55:26 [SpawnProcess-1] [INFO] Тест #8: rc=0, time=4.6ms, mem=25.8MB
+2026-12-17 00:55:26 [SpawnProcess-1] [INFO] Тест #9: rc=0, time=4.6ms, mem=25.8MB
+2026-12-17 00:55:26 [SpawnProcess-1] [INFO] Тест #10: rc=0, time=4.6ms, mem=25.8MB
+2026-12-17 00:55:26 [SpawnProcess-1] [INFO] Тест #11: rc=0, time=4.6ms, mem=25.8MB
+2026-12-17 00:55:26 [SpawnProcess-1] [INFO] Тест #12: rc=0, time=4.6ms, mem=25.8MB
+2026-12-17 00:55:26 [SpawnProcess-1] [INFO] Тест #13: rc=0, time=4.6ms, mem=25.8MB
+2026-12-17 00:55:26 [SpawnProcess-1] [INFO] Тест #14: rc=0, time=4.6ms, mem=25.8MB
+2026-12-17 00:55:26 [SpawnProcess-1] [INFO] Тест #15: rc=0, time=4.6ms, mem=25.8MB
+2026-12-17 00:55:26 [SpawnProcess-1] [INFO] Тест #16: rc=0, time=4.6ms, mem=25.8MB
+2026-12-17 00:55:26 [SpawnProcess-1] [INFO] Тест #17: rc=0, time=4.6ms, mem=25.8MB
+2026-12-17 00:55:26 [SpawnProcess-1] [INFO] Тест #18: rc=0, time=4.6ms, mem=25.8MB
+2026-12-17 00:55:26 [SpawnProcess-1] [INFO] Тест #19: rc=0, time=4.6ms, mem=25.8MB
+2026-12-17 00:55:26 [SpawnProcess-1] [INFO] Тест #20: rc=0, time=4.6ms, mem=25.8MB
+2026-12-17 00:55:26 [SpawnProcess-1] [INFO] Задача 11: тест #1 FAIL (wrong output)
+2026-12-17 00:55:26 [SpawnProcess-1] [INFO] Задача 11: тест #2 FAIL (wrong output)
+2026-12-17 00:55:26 [SpawnProcess-1] [INFO] Задача 11: тест #3 FAIL (wrong output)
+2026-12-17 00:55:26 [SpawnProcess-1] [INFO] Задача 11: тест #4 FAIL (wrong output)
+2026-12-17 00:55:26 [SpawnProcess-1] [INFO] Задача 11: тест #5 FAIL (wrong output)
+2026-12-17 00:55:26 [SpawnProcess-1] [INFO] Задача 11: тест #6 FAIL (wrong output)
+2026-12-17 00:55:26 [SpawnProcess-1] [INFO] Задача 11: тест #7 FAIL (wrong output)
+2026-12-17 00:55:26 [SpawnProcess-1] [INFO] Задача 11: тест #8 FAIL (wrong output)
+2026-12-17 00:55:26 [SpawnProcess-1] [INFO] Задача 11: тест #9 FAIL (wrong output)
+2026-12-17 00:55:26 [SpawnProcess-1] [INFO] Задача 11: тест #10 FAIL (wrong output)
+2026-12-17 00:55:26 [SpawnProcess-1] [INFO] Задача 11: тест #11 FAIL (wrong output)
+2026-12-17 00:55:26 [SpawnProcess-1] [INFO] Задача 11: тест #12 FAIL (wrong output)
+2026-12-17 00:55:26 [SpawnProcess-1] [INFO] Задача 11: тест #13 FAIL (wrong output)
+2026-12-17 00:55:26 [SpawnProcess-1] [INFO] Задача 11: тест #14 FAIL (wrong output)
+2026-12-17 00:55:26 [SpawnProcess-1] [INFO] Задача 11: тест #15 FAIL (wrong output)
+2026-12-17 00:55:26 [SpawnProcess-1] [INFO] Задача 11: тест #16 FAIL (wrong output)
+2026-12-17 00:55:26 [SpawnProcess-1] [INFO] Задача 11: тест #17 FAIL (wrong output)
+2026-12-17 00:55:26 [SpawnProcess-1] [INFO] Задача 11: тест #18 FAIL (wrong output)
+2026-12-17 00:55:26 [SpawnProcess-1] [INFO] Задача 11: тест #19 FAIL (wrong output)
+2026-12-17 00:55:26 [SpawnProcess-1] [INFO] Задача 11: тест #20 FAIL (wrong output)
+2026-12-17 00:55:26 [SpawnProcess-1] [INFO] Задача 11: итог 0/50 (partial)
+2026-12-17 00:55:26 [MainProcess] [INFO] 
+2026-12-17 00:55:26 [MainProcess] [INFO] === Задача 11: Степень числа ===
+2026-12-17 00:55:26 [MainProcess] [INFO] [FAIL] #1: wrong output expected '1\n', got 'sda3\n'
+2026-12-17 00:55:26 [MainProcess] [INFO] [FAIL] #2: wrong output expected '2\n', got 'sda5\n'
+2026-12-17 00:55:26 [MainProcess] [INFO] [FAIL] #3: wrong output expected '2\n', got 'sda6\n'
+2026-12-17 00:55:26 [MainProcess] [INFO] [FAIL] #4: wrong output expected '2\n', got 'sda7\n'
+2026-12-17 00:55:26 [MainProcess] [INFO] [FAIL] #5: wrong output expected '3\n', got 'sda9\n'
+2026-12-17 00:55:26 [MainProcess] [INFO] [FAIL] #6: wrong output expected '3\n', got 'sda12\n'
+2026-12-17 00:55:26 [MainProcess] [INFO] [FAIL] #7: wrong output expected '3\n', got 'sda15\n'
+2026-12-17 00:55:26 [MainProcess] [INFO] [FAIL] #8: wrong output expected '4\n', got 'sda17\n'
+2026-12-17 00:55:26 [MainProcess] [INFO] [FAIL] #9: wrong output expected '4\n', got 'sda25\n'
+2026-12-17 00:55:26 [MainProcess] [INFO] [FAIL] #10: wrong output expected '4\n', got 'sda31\n'
+2026-12-17 00:55:26 [MainProcess] [INFO] [FAIL] #11: wrong output expected '5\n', got 'sda33\n'
+2026-12-17 00:55:26 [MainProcess] [INFO] [FAIL] #12: wrong output expected '5\n', got 'sda63\n'
+2026-12-17 00:55:26 [MainProcess] [INFO] [FAIL] #13: wrong output expected '6\n', got 'sda65\n'
+2026-12-17 00:55:26 [MainProcess] [INFO] [FAIL] #14: wrong output expected '6\n', got 'sda100\n'
+2026-12-17 00:55:26 [MainProcess] [INFO] [FAIL] #15: wrong output expected '7\n', got 'sda255\n'
+2026-12-17 00:55:26 [MainProcess] [INFO] [FAIL] #16: wrong output expected '8\n', got 'sda500\n'
+2026-12-17 00:55:26 [MainProcess] [INFO] [FAIL] #17: wrong output expected '9\n', got 'sda1023\n'
+2026-12-17 00:55:26 [MainProcess] [INFO] [FAIL] #18: wrong output expected '13\n', got 'sda10000\n'
+2026-12-17 00:55:26 [MainProcess] [INFO] [FAIL] #19: wrong output expected '19\n', got 'sda1000000\n'
+2026-12-17 00:55:26 [MainProcess] [INFO] [FAIL] #20: wrong output expected '29\n', got 'sda999999999\n'
+2026-12-17 00:55:26 [MainProcess] [INFO] Результат: 0/50
+2026-12-17 00:55:26 [MainProcess] [INFO] 
+2026-12-17 00:55:26 [MainProcess] [INFO] ИТОГО: 0/50 баллов
+2026-12-17 00:55:26 [MainProcess] [INFO] Задач решено полностью: 0/1
+2026-12-17 00:55:26 [MainProcess] [INFO] Отчёт сохранён в P:\PycharmProjects\Python_VS_Sport\orcestrator\logs\report.json
+2026-12-17 00:58:51 [MainProcess] [INFO] Старт: 1 задач, 8 воркеров
+2026-12-17 00:58:51 [MainProcess] [INFO] Параллельная проверка: 1 задач, 8 воркеров
+2026-12-17 00:58:51 [SpawnProcess-1] [INFO] --- Задача 11: начало проверки (tasks\11)
+2026-12-17 00:58:51 [SpawnProcess-1] [INFO] Задача 11: 20 тестов, максимум 50 баллов, лимиты: 1.0s / 256 МБ
+2026-12-17 00:58:51 [SpawnProcess-1] [DEBUG] Задача 11: код решения — 49 символов, 3 строк
+2026-12-17 00:58:51 [SpawnProcess-1] [WARNING] isolated=True не поддерживается на Windows, откат на последовательный прогон
+2026-12-17 00:58:51 [SpawnProcess-1] [INFO] Тест #1: rc=0, time=4.7ms, mem=25.5MB
+2026-12-17 00:58:51 [SpawnProcess-1] [INFO] Тест #2: rc=0, time=4.7ms, mem=25.5MB
+2026-12-17 00:58:51 [SpawnProcess-1] [INFO] Тест #3: rc=0, time=4.7ms, mem=25.5MB
+2026-12-17 00:58:51 [SpawnProcess-1] [INFO] Тест #4: rc=0, time=4.7ms, mem=25.5MB
+2026-12-17 00:58:51 [SpawnProcess-1] [INFO] Тест #5: rc=0, time=4.7ms, mem=25.5MB
+2026-12-17 00:58:51 [SpawnProcess-1] [INFO] Тест #6: rc=0, time=4.7ms, mem=25.5MB
+2026-12-17 00:58:51 [SpawnProcess-1] [INFO] Тест #7: rc=0, time=4.7ms, mem=25.5MB
+2026-12-17 00:58:51 [SpawnProcess-1] [INFO] Тест #8: rc=0, time=4.7ms, mem=25.5MB
+2026-12-17 00:58:51 [SpawnProcess-1] [INFO] Тест #9: rc=0, time=4.7ms, mem=25.5MB
+2026-12-17 00:58:51 [SpawnProcess-1] [INFO] Тест #10: rc=0, time=4.7ms, mem=25.5MB
+2026-12-17 00:58:51 [SpawnProcess-1] [INFO] Тест #11: rc=0, time=4.7ms, mem=25.5MB
+2026-12-17 00:58:51 [SpawnProcess-1] [INFO] Тест #12: rc=0, time=4.7ms, mem=25.5MB
+2026-12-17 00:58:51 [SpawnProcess-1] [INFO] Тест #13: rc=0, time=4.7ms, mem=25.5MB
+2026-12-17 00:58:51 [SpawnProcess-1] [INFO] Тест #14: rc=0, time=4.7ms, mem=25.5MB
+2026-12-17 00:58:51 [SpawnProcess-1] [INFO] Тест #15: rc=0, time=4.7ms, mem=25.5MB
+2026-12-17 00:58:51 [SpawnProcess-1] [INFO] Тест #16: rc=0, time=4.7ms, mem=25.5MB
+2026-12-17 00:58:51 [SpawnProcess-1] [INFO] Тест #17: rc=0, time=4.7ms, mem=25.5MB
+2026-12-17 00:58:51 [SpawnProcess-1] [INFO] Тест #18: rc=0, time=4.7ms, mem=25.5MB
+2026-12-17 00:58:51 [SpawnProcess-1] [INFO] Тест #19: rc=0, time=4.7ms, mem=25.5MB
+2026-12-17 00:58:51 [SpawnProcess-1] [INFO] Тест #20: rc=0, time=4.7ms, mem=25.5MB
+2026-12-17 00:58:51 [SpawnProcess-1] [INFO] Задача 11: тест #1 FAIL (wrong output)
+2026-12-17 00:58:51 [SpawnProcess-1] [INFO] Задача 11: тест #2 FAIL (wrong output)
+2026-12-17 00:58:51 [SpawnProcess-1] [INFO] Задача 11: тест #3 FAIL (wrong output)
+2026-12-17 00:58:51 [SpawnProcess-1] [INFO] Задача 11: тест #4 FAIL (wrong output)
+2026-12-17 00:58:51 [SpawnProcess-1] [INFO] Задача 11: тест #5 FAIL (wrong output)
+2026-12-17 00:58:51 [SpawnProcess-1] [INFO] Задача 11: тест #6 FAIL (wrong output)
+2026-12-17 00:58:51 [SpawnProcess-1] [INFO] Задача 11: тест #7 FAIL (wrong output)
+2026-12-17 00:58:51 [SpawnProcess-1] [INFO] Задача 11: тест #8 FAIL (wrong output)
+2026-12-17 00:58:51 [SpawnProcess-1] [INFO] Задача 11: тест #9 FAIL (wrong output)
+2026-12-17 00:58:51 [SpawnProcess-1] [INFO] Задача 11: тест #10 FAIL (wrong output)
+2026-12-17 00:58:51 [SpawnProcess-1] [INFO] Задача 11: тест #11 FAIL (wrong output)
+2026-12-17 00:58:51 [SpawnProcess-1] [INFO] Задача 11: тест #12 FAIL (wrong output)
+2026-12-17 00:58:51 [SpawnProcess-1] [INFO] Задача 11: тест #13 FAIL (wrong output)
+2026-12-17 00:58:51 [SpawnProcess-1] [INFO] Задача 11: тест #14 FAIL (wrong output)
+2026-12-17 00:58:51 [SpawnProcess-1] [INFO] Задача 11: тест #15 FAIL (wrong output)
+2026-12-17 00:58:51 [SpawnProcess-1] [INFO] Задача 11: тест #16 FAIL (wrong output)
+2026-12-17 00:58:51 [SpawnProcess-1] [INFO] Задача 11: тест #17 FAIL (wrong output)
+2026-12-17 00:58:51 [SpawnProcess-1] [INFO] Задача 11: тест #18 FAIL (wrong output)
+2026-12-17 00:58:51 [SpawnProcess-1] [INFO] Задача 11: тест #19 FAIL (wrong output)
+2026-12-17 00:58:51 [SpawnProcess-1] [INFO] Задача 11: тест #20 FAIL (wrong output)
+2026-12-17 00:58:51 [SpawnProcess-1] [INFO] Задача 11: итог 0/50 (partial)
+2026-12-17 00:58:51 [MainProcess] [INFO] 
+2026-12-17 00:58:51 [MainProcess] [INFO] === Задача 11: Степень числа ===
+2026-12-17 00:58:51 [MainProcess] [INFO] [FAIL] #1: wrong output expected '1\n', got 'sda3\n'
+2026-12-17 00:58:51 [MainProcess] [INFO] [FAIL] #2: wrong output expected '2\n', got 'sda5\n'
+2026-12-17 00:58:51 [MainProcess] [INFO] [FAIL] #3: wrong output expected '2\n', got 'sda6\n'
+2026-12-17 00:58:51 [MainProcess] [INFO] [FAIL] #4: wrong output expected '2\n', got 'sda7\n'
+2026-12-17 00:58:51 [MainProcess] [INFO] [FAIL] #5: wrong output expected '3\n', got 'sda9\n'
+2026-12-17 00:58:51 [MainProcess] [INFO] [FAIL] #6: wrong output expected '3\n', got 'sda12\n'
+2026-12-17 00:58:51 [MainProcess] [INFO] [FAIL] #7: wrong output expected '3\n', got 'sda15\n'
+2026-12-17 00:58:51 [MainProcess] [INFO] [FAIL] #8: wrong output expected '4\n', got 'sda17\n'
+2026-12-17 00:58:51 [MainProcess] [INFO] [FAIL] #9: wrong output expected '4\n', got 'sda25\n'
+2026-12-17 00:58:51 [MainProcess] [INFO] [FAIL] #10: wrong output expected '4\n', got 'sda31\n'
+2026-12-17 00:58:51 [MainProcess] [INFO] [FAIL] #11: wrong output expected '5\n', got 'sda33\n'
+2026-12-17 00:58:51 [MainProcess] [INFO] [FAIL] #12: wrong output expected '5\n', got 'sda63\n'
+2026-12-17 00:58:51 [MainProcess] [INFO] [FAIL] #13: wrong output expected '6\n', got 'sda65\n'
+2026-12-17 00:58:51 [MainProcess] [INFO] [FAIL] #14: wrong output expected '6\n', got 'sda100\n'
+2026-12-17 00:58:51 [MainProcess] [INFO] [FAIL] #15: wrong output expected '7\n', got 'sda255\n'
+2026-12-17 00:58:51 [MainProcess] [INFO] [FAIL] #16: wrong output expected '8\n', got 'sda500\n'
+2026-12-17 00:58:51 [MainProcess] [INFO] [FAIL] #17: wrong output expected '9\n', got 'sda1023\n'
+2026-12-17 00:58:51 [MainProcess] [INFO] [FAIL] #18: wrong output expected '13\n', got 'sda10000\n'
+2026-12-17 00:58:51 [MainProcess] [INFO] [FAIL] #19: wrong output expected '19\n', got 'sda1000000\n'
+2026-12-17 00:58:51 [MainProcess] [INFO] [FAIL] #20: wrong output expected '29\n', got 'sda999999999\n'
+2026-12-17 00:58:51 [MainProcess] [INFO] Результат: 0/50
+2026-12-17 00:58:51 [MainProcess] [INFO] 
+2026-12-17 00:58:51 [MainProcess] [INFO] ИТОГО: 0/50 баллов
+2026-12-17 00:58:51 [MainProcess] [INFO] Задач решено полностью: 0/1
+2026-12-17 00:58:51 [MainProcess] [INFO] Отчёт сохранён в P:\PycharmProjects\Python_VS_Sport\orcestrator\logs\report.json
+2026-12-17 00:59:09 [MainProcess] [INFO] Старт: 1 задач, 8 воркеров
+2026-12-17 00:59:09 [MainProcess] [INFO] Параллельная проверка: 1 задач, 8 воркеров
+2026-12-17 00:59:10 [SpawnProcess-1] [INFO] --- Задача 11: начало проверки (tasks\11)
+2026-12-17 00:59:10 [SpawnProcess-1] [INFO] Задача 11: 20 тестов, максимум 50 баллов, лимиты: 1.0s / 256 МБ
+2026-12-17 00:59:10 [SpawnProcess-1] [DEBUG] Задача 11: код решения — 49 символов, 3 строк
+2026-12-17 00:59:10 [SpawnProcess-1] [WARNING] isolated=True не поддерживается на Windows, откат на последовательный прогон
+2026-12-17 00:59:10 [SpawnProcess-1] [INFO] Тест #1: rc=0, time=4.6ms, mem=25.5MB
+2026-12-17 00:59:10 [SpawnProcess-1] [INFO] Тест #2: rc=0, time=4.6ms, mem=25.5MB
+2026-12-17 00:59:10 [SpawnProcess-1] [INFO] Тест #3: rc=0, time=4.6ms, mem=25.5MB
+2026-12-17 00:59:10 [SpawnProcess-1] [INFO] Тест #4: rc=0, time=4.6ms, mem=25.5MB
+2026-12-17 00:59:10 [SpawnProcess-1] [INFO] Тест #5: rc=0, time=4.6ms, mem=25.5MB
+2026-12-17 00:59:10 [SpawnProcess-1] [INFO] Тест #6: rc=0, time=4.6ms, mem=25.5MB
+2026-12-17 00:59:10 [SpawnProcess-1] [INFO] Тест #7: rc=0, time=4.6ms, mem=25.5MB
+2026-12-17 00:59:10 [SpawnProcess-1] [INFO] Тест #8: rc=0, time=4.6ms, mem=25.5MB
+2026-12-17 00:59:10 [SpawnProcess-1] [INFO] Тест #9: rc=0, time=4.6ms, mem=25.5MB
+2026-12-17 00:59:10 [SpawnProcess-1] [INFO] Тест #10: rc=0, time=4.6ms, mem=25.5MB
+2026-12-17 00:59:10 [SpawnProcess-1] [INFO] Тест #11: rc=0, time=4.6ms, mem=25.5MB
+2026-12-17 00:59:10 [SpawnProcess-1] [INFO] Тест #12: rc=0, time=4.6ms, mem=25.5MB
+2026-12-17 00:59:10 [SpawnProcess-1] [INFO] Тест #13: rc=0, time=4.6ms, mem=25.5MB
+2026-12-17 00:59:10 [SpawnProcess-1] [INFO] Тест #14: rc=0, time=4.6ms, mem=25.5MB
+2026-12-17 00:59:10 [SpawnProcess-1] [INFO] Тест #15: rc=0, time=4.6ms, mem=25.5MB
+2026-12-17 00:59:10 [SpawnProcess-1] [INFO] Тест #16: rc=0, time=4.6ms, mem=25.5MB
+2026-12-17 00:59:10 [SpawnProcess-1] [INFO] Тест #17: rc=0, time=4.6ms, mem=25.5MB
+2026-12-17 00:59:10 [SpawnProcess-1] [INFO] Тест #18: rc=0, time=4.6ms, mem=25.5MB
+2026-12-17 00:59:10 [SpawnProcess-1] [INFO] Тест #19: rc=0, time=4.6ms, mem=25.5MB
+2026-12-17 00:59:10 [SpawnProcess-1] [INFO] Тест #20: rc=0, time=4.6ms, mem=25.5MB
+2026-12-17 00:59:10 [SpawnProcess-1] [INFO] Задача 11: тест #1 FAIL (wrong output)
+2026-12-17 00:59:10 [SpawnProcess-1] [INFO] Задача 11: тест #2 FAIL (wrong output)
+2026-12-17 00:59:10 [SpawnProcess-1] [INFO] Задача 11: тест #3 FAIL (wrong output)
+2026-12-17 00:59:10 [SpawnProcess-1] [INFO] Задача 11: тест #4 FAIL (wrong output)
+2026-12-17 00:59:10 [SpawnProcess-1] [INFO] Задача 11: тест #5 FAIL (wrong output)
+2026-12-17 00:59:10 [SpawnProcess-1] [INFO] Задача 11: тест #6 FAIL (wrong output)
+2026-12-17 00:59:10 [SpawnProcess-1] [INFO] Задача 11: тест #7 FAIL (wrong output)
+2026-12-17 00:59:10 [SpawnProcess-1] [INFO] Задача 11: тест #8 FAIL (wrong output)
+2026-12-17 00:59:10 [SpawnProcess-1] [INFO] Задача 11: тест #9 FAIL (wrong output)
+2026-12-17 00:59:10 [SpawnProcess-1] [INFO] Задача 11: тест #10 FAIL (wrong output)
+2026-12-17 00:59:10 [SpawnProcess-1] [INFO] Задача 11: тест #11 FAIL (wrong output)
+2026-12-17 00:59:10 [SpawnProcess-1] [INFO] Задача 11: тест #12 FAIL (wrong output)
+2026-12-17 00:59:10 [SpawnProcess-1] [INFO] Задача 11: тест #13 FAIL (wrong output)
+2026-12-17 00:59:10 [SpawnProcess-1] [INFO] Задача 11: тест #14 FAIL (wrong output)
+2026-12-17 00:59:10 [SpawnProcess-1] [INFO] Задача 11: тест #15 FAIL (wrong output)
+2026-12-17 00:59:10 [SpawnProcess-1] [INFO] Задача 11: тест #16 FAIL (wrong output)
+2026-12-17 00:59:10 [SpawnProcess-1] [INFO] Задача 11: тест #17 FAIL (wrong output)
+2026-12-17 00:59:10 [SpawnProcess-1] [INFO] Задача 11: тест #18 FAIL (wrong output)
+2026-12-17 00:59:10 [SpawnProcess-1] [INFO] Задача 11: тест #19 FAIL (wrong output)
+2026-12-17 00:59:10 [SpawnProcess-1] [INFO] Задача 11: тест #20 FAIL (wrong output)
+2026-12-17 00:59:10 [SpawnProcess-1] [INFO] Задача 11: итог 0/50 (partial)
+2026-12-17 00:59:10 [MainProcess] [INFO] 
+2026-12-17 00:59:10 [MainProcess] [INFO] === Задача 11: Степень числа ===
+2026-12-17 00:59:10 [MainProcess] [INFO] [FAIL] #1: wrong output expected '1\n', got 'sda3\n'
+2026-12-17 00:59:10 [MainProcess] [INFO] [FAIL] #2: wrong output expected '2\n', got 'sda5\n'
+2026-12-17 00:59:10 [MainProcess] [INFO] [FAIL] #3: wrong output expected '2\n', got 'sda6\n'
+2026-12-17 00:59:10 [MainProcess] [INFO] [FAIL] #4: wrong output expected '2\n', got 'sda7\n'
+2026-12-17 00:59:10 [MainProcess] [INFO] [FAIL] #5: wrong output expected '3\n', got 'sda9\n'
+2026-12-17 00:59:10 [MainProcess] [INFO] [FAIL] #6: wrong output expected '3\n', got 'sda12\n'
+2026-12-17 00:59:10 [MainProcess] [INFO] [FAIL] #7: wrong output expected '3\n', got 'sda15\n'
+2026-12-17 00:59:10 [MainProcess] [INFO] [FAIL] #8: wrong output expected '4\n', got 'sda17\n'
+2026-12-17 00:59:10 [MainProcess] [INFO] [FAIL] #9: wrong output expected '4\n', got 'sda25\n'
+2026-12-17 00:59:10 [MainProcess] [INFO] [FAIL] #10: wrong output expected '4\n', got 'sda31\n'
+2026-12-17 00:59:10 [MainProcess] [INFO] [FAIL] #11: wrong output expected '5\n', got 'sda33\n'
+2026-12-17 00:59:10 [MainProcess] [INFO] [FAIL] #12: wrong output expected '5\n', got 'sda63\n'
+2026-12-17 00:59:10 [MainProcess] [INFO] [FAIL] #13: wrong output expected '6\n', got 'sda65\n'
+2026-12-17 00:59:10 [MainProcess] [INFO] [FAIL] #14: wrong output expected '6\n', got 'sda100\n'
+2026-12-17 00:59:10 [MainProcess] [INFO] [FAIL] #15: wrong output expected '7\n', got 'sda255\n'
+2026-12-17 00:59:10 [MainProcess] [INFO] [FAIL] #16: wrong output expected '8\n', got 'sda500\n'
+2026-12-17 00:59:10 [MainProcess] [INFO] [FAIL] #17: wrong output expected '9\n', got 'sda1023\n'
+2026-12-17 00:59:10 [MainProcess] [INFO] [FAIL] #18: wrong output expected '13\n', got 'sda10000\n'
+2026-12-17 00:59:10 [MainProcess] [INFO] [FAIL] #19: wrong output expected '19\n', got 'sda1000000\n'
+2026-12-17 00:59:10 [MainProcess] [INFO] [FAIL] #20: wrong output expected '29\n', got 'sda999999999\n'
+2026-12-17 00:59:10 [MainProcess] [INFO] Результат: 0/50
+2026-12-17 00:59:10 [MainProcess] [INFO] 
+2026-12-17 00:59:10 [MainProcess] [INFO] ИТОГО: 0/50 баллов
+2026-12-17 00:59:10 [MainProcess] [INFO] Задач решено полностью: 0/1
+2026-12-17 00:59:10 [MainProcess] [INFO] Отчёт сохранён в P:\PycharmProjects\Python_VS_Sport\orcestrator\logs\report.json
+2026-12-17 00:59:14 [MainProcess] [INFO] Старт: 1 задач, 8 воркеров
+2026-12-17 00:59:14 [MainProcess] [INFO] Параллельная проверка: 1 задач, 8 воркеров
+2026-12-17 00:59:14 [SpawnProcess-1] [INFO] --- Задача 11: начало проверки (tasks\11)
+2026-12-17 00:59:14 [SpawnProcess-1] [INFO] Задача 11: 20 тестов, максимум 50 баллов, лимиты: 1.0s / 256 МБ
+2026-12-17 00:59:14 [SpawnProcess-1] [DEBUG] Задача 11: код решения — 49 символов, 3 строк
+2026-12-17 00:59:14 [SpawnProcess-1] [WARNING] isolated=True не поддерживается на Windows, откат на последовательный прогон
+2026-12-17 00:59:14 [SpawnProcess-1] [INFO] Тест #1: rc=0, time=4.6ms, mem=26.5MB
+2026-12-17 00:59:14 [SpawnProcess-1] [INFO] Тест #2: rc=0, time=4.6ms, mem=26.5MB
+2026-12-17 00:59:14 [SpawnProcess-1] [INFO] Тест #3: rc=0, time=4.6ms, mem=26.5MB
+2026-12-17 00:59:14 [SpawnProcess-1] [INFO] Тест #4: rc=0, time=4.6ms, mem=26.5MB
+2026-12-17 00:59:14 [SpawnProcess-1] [INFO] Тест #5: rc=0, time=4.6ms, mem=26.5MB
+2026-12-17 00:59:14 [SpawnProcess-1] [INFO] Тест #6: rc=0, time=4.6ms, mem=26.5MB
+2026-12-17 00:59:14 [SpawnProcess-1] [INFO] Тест #7: rc=0, time=4.6ms, mem=26.5MB
+2026-12-17 00:59:14 [SpawnProcess-1] [INFO] Тест #8: rc=0, time=4.6ms, mem=26.5MB
+2026-12-17 00:59:14 [SpawnProcess-1] [INFO] Тест #9: rc=0, time=4.6ms, mem=26.5MB
+2026-12-17 00:59:14 [SpawnProcess-1] [INFO] Тест #10: rc=0, time=4.6ms, mem=26.5MB
+2026-12-17 00:59:14 [SpawnProcess-1] [INFO] Тест #11: rc=0, time=4.6ms, mem=26.5MB
+2026-12-17 00:59:14 [SpawnProcess-1] [INFO] Тест #12: rc=0, time=4.6ms, mem=26.5MB
+2026-12-17 00:59:14 [SpawnProcess-1] [INFO] Тест #13: rc=0, time=4.6ms, mem=26.5MB
+2026-12-17 00:59:14 [SpawnProcess-1] [INFO] Тест #14: rc=0, time=4.6ms, mem=26.5MB
+2026-12-17 00:59:14 [SpawnProcess-1] [INFO] Тест #15: rc=0, time=4.6ms, mem=26.5MB
+2026-12-17 00:59:14 [SpawnProcess-1] [INFO] Тест #16: rc=0, time=4.6ms, mem=26.5MB
+2026-12-17 00:59:14 [SpawnProcess-1] [INFO] Тест #17: rc=0, time=4.6ms, mem=26.5MB
+2026-12-17 00:59:15 [SpawnProcess-1] [INFO] Тест #18: rc=0, time=4.6ms, mem=26.5MB
+2026-12-17 00:59:15 [SpawnProcess-1] [INFO] Тест #19: rc=0, time=4.6ms, mem=26.5MB
+2026-12-17 00:59:15 [SpawnProcess-1] [INFO] Тест #20: rc=0, time=4.6ms, mem=26.5MB
+2026-12-17 00:59:15 [SpawnProcess-1] [INFO] Задача 11: тест #1 FAIL (wrong output)
+2026-12-17 00:59:15 [SpawnProcess-1] [INFO] Задача 11: тест #2 FAIL (wrong output)
+2026-12-17 00:59:15 [SpawnProcess-1] [INFO] Задача 11: тест #3 FAIL (wrong output)
+2026-12-17 00:59:15 [SpawnProcess-1] [INFO] Задача 11: тест #4 FAIL (wrong output)
+2026-12-17 00:59:15 [SpawnProcess-1] [INFO] Задача 11: тест #5 FAIL (wrong output)
+2026-12-17 00:59:15 [SpawnProcess-1] [INFO] Задача 11: тест #6 FAIL (wrong output)
+2026-12-17 00:59:15 [SpawnProcess-1] [INFO] Задача 11: тест #7 FAIL (wrong output)
+2026-12-17 00:59:15 [SpawnProcess-1] [INFO] Задача 11: тест #8 FAIL (wrong output)
+2026-12-17 00:59:15 [SpawnProcess-1] [INFO] Задача 11: тест #9 FAIL (wrong output)
+2026-12-17 00:59:15 [SpawnProcess-1] [INFO] Задача 11: тест #10 FAIL (wrong output)
+2026-12-17 00:59:15 [SpawnProcess-1] [INFO] Задача 11: тест #11 FAIL (wrong output)
+2026-12-17 00:59:15 [SpawnProcess-1] [INFO] Задача 11: тест #12 FAIL (wrong output)
+2026-12-17 00:59:15 [SpawnProcess-1] [INFO] Задача 11: тест #13 FAIL (wrong output)
+2026-12-17 00:59:15 [SpawnProcess-1] [INFO] Задача 11: тест #14 FAIL (wrong output)
+2026-12-17 00:59:15 [SpawnProcess-1] [INFO] Задача 11: тест #15 FAIL (wrong output)
+2026-12-17 00:59:15 [SpawnProcess-1] [INFO] Задача 11: тест #16 FAIL (wrong output)
+2026-12-17 00:59:15 [SpawnProcess-1] [INFO] Задача 11: тест #17 FAIL (wrong output)
+2026-12-17 00:59:15 [SpawnProcess-1] [INFO] Задача 11: тест #18 FAIL (wrong output)
+2026-12-17 00:59:15 [SpawnProcess-1] [INFO] Задача 11: тест #19 FAIL (wrong output)
+2026-12-17 00:59:15 [SpawnProcess-1] [INFO] Задача 11: тест #20 FAIL (wrong output)
+2026-12-17 00:59:15 [SpawnProcess-1] [INFO] Задача 11: итог 0/50 (partial)
+2026-12-17 00:59:15 [MainProcess] [INFO] 
+2026-12-17 00:59:15 [MainProcess] [INFO] === Задача 11: Степень числа ===
+2026-12-17 00:59:15 [MainProcess] [INFO] [FAIL] #1: wrong output expected '1\n', got 'sda3\n'
+2026-12-17 00:59:15 [MainProcess] [INFO] [FAIL] #2: wrong output expected '2\n', got 'sda5\n'
+2026-12-17 00:59:15 [MainProcess] [INFO] [FAIL] #3: wrong output expected '2\n', got 'sda6\n'
+2026-12-17 00:59:15 [MainProcess] [INFO] [FAIL] #4: wrong output expected '2\n', got 'sda7\n'
+2026-12-17 00:59:15 [MainProcess] [INFO] [FAIL] #5: wrong output expected '3\n', got 'sda9\n'
+2026-12-17 00:59:15 [MainProcess] [INFO] [FAIL] #6: wrong output expected '3\n', got 'sda12\n'
+2026-12-17 00:59:15 [MainProcess] [INFO] [FAIL] #7: wrong output expected '3\n', got 'sda15\n'
+2026-12-17 00:59:15 [MainProcess] [INFO] [FAIL] #8: wrong output expected '4\n', got 'sda17\n'
+2026-12-17 00:59:15 [MainProcess] [INFO] [FAIL] #9: wrong output expected '4\n', got 'sda25\n'
+2026-12-17 00:59:15 [MainProcess] [INFO] [FAIL] #10: wrong output expected '4\n', got 'sda31\n'
+2026-12-17 00:59:15 [MainProcess] [INFO] [FAIL] #11: wrong output expected '5\n', got 'sda33\n'
+2026-12-17 00:59:15 [MainProcess] [INFO] [FAIL] #12: wrong output expected '5\n', got 'sda63\n'
+2026-12-17 00:59:15 [MainProcess] [INFO] [FAIL] #13: wrong output expected '6\n', got 'sda65\n'
+2026-12-17 00:59:15 [MainProcess] [INFO] [FAIL] #14: wrong output expected '6\n', got 'sda100\n'
+2026-12-17 00:59:15 [MainProcess] [INFO] [FAIL] #15: wrong output expected '7\n', got 'sda255\n'
+2026-12-17 00:59:15 [MainProcess] [INFO] [FAIL] #16: wrong output expected '8\n', got 'sda500\n'
+2026-12-17 00:59:15 [MainProcess] [INFO] [FAIL] #17: wrong output expected '9\n', got 'sda1023\n'
+2026-12-17 00:59:15 [MainProcess] [INFO] [FAIL] #18: wrong output expected '13\n', got 'sda10000\n'
+2026-12-17 00:59:15 [MainProcess] [INFO] [FAIL] #19: wrong output expected '19\n', got 'sda1000000\n'
+2026-12-17 00:59:15 [MainProcess] [INFO] [FAIL] #20: wrong output expected '29\n', got 'sda999999999\n'
+2026-12-17 00:59:15 [MainProcess] [INFO] Результат: 0/50
+2026-12-17 00:59:15 [MainProcess] [INFO] 
+2026-12-17 00:59:15 [MainProcess] [INFO] ИТОГО: 0/50 баллов
+2026-12-17 00:59:15 [MainProcess] [INFO] Задач решено полностью: 0/1
+2026-12-17 00:59:15 [MainProcess] [INFO] Отчёт сохранён в P:\PycharmProjects\Python_VS_Sport\orcestrator\logs\report.json
+2026-12-17 01:00:07 [MainProcess] [INFO] Старт: 1 задач, 8 воркеров
+2026-12-17 01:00:07 [MainProcess] [INFO] Параллельная проверка: 1 задач, 8 воркеров
+2026-12-17 01:00:07 [SpawnProcess-1] [INFO] --- Задача 11: начало проверки (tasks\11)
+2026-12-17 01:00:07 [SpawnProcess-1] [INFO] Задача 11: 20 тестов, максимум 50 баллов, лимиты: 1.0s / 256 МБ
+2026-12-17 01:00:07 [SpawnProcess-1] [DEBUG] Задача 11: код решения — 49 символов, 3 строк
+2026-12-17 01:00:07 [SpawnProcess-1] [WARNING] isolated=True не поддерживается на Windows, откат на последовательный прогон
+2026-12-17 01:00:07 [SpawnProcess-1] [INFO] Тест #1: rc=0, time=5.7ms, mem=25.9MB
+2026-12-17 01:00:07 [SpawnProcess-1] [INFO] Тест #2: rc=0, time=5.7ms, mem=25.9MB
+2026-12-17 01:00:07 [SpawnProcess-1] [INFO] Тест #3: rc=0, time=5.7ms, mem=25.9MB
+2026-12-17 01:00:07 [SpawnProcess-1] [INFO] Тест #4: rc=0, time=5.7ms, mem=25.9MB
+2026-12-17 01:00:07 [SpawnProcess-1] [INFO] Тест #5: rc=0, time=5.7ms, mem=25.9MB
+2026-12-17 01:00:07 [SpawnProcess-1] [INFO] Тест #6: rc=0, time=5.7ms, mem=25.9MB
+2026-12-17 01:00:07 [SpawnProcess-1] [INFO] Тест #7: rc=0, time=5.7ms, mem=25.9MB
+2026-12-17 01:00:07 [SpawnProcess-1] [INFO] Тест #8: rc=0, time=5.7ms, mem=25.9MB
+2026-12-17 01:00:07 [SpawnProcess-1] [INFO] Тест #9: rc=0, time=5.7ms, mem=25.9MB
+2026-12-17 01:00:07 [SpawnProcess-1] [INFO] Тест #10: rc=0, time=5.7ms, mem=25.9MB
+2026-12-17 01:00:07 [SpawnProcess-1] [INFO] Тест #11: rc=0, time=5.7ms, mem=25.9MB
+2026-12-17 01:00:07 [SpawnProcess-1] [INFO] Тест #12: rc=0, time=5.7ms, mem=25.9MB
+2026-12-17 01:00:07 [SpawnProcess-1] [INFO] Тест #13: rc=0, time=5.7ms, mem=25.9MB
+2026-12-17 01:00:07 [SpawnProcess-1] [INFO] Тест #14: rc=0, time=5.7ms, mem=25.9MB
+2026-12-17 01:00:07 [SpawnProcess-1] [INFO] Тест #15: rc=0, time=5.7ms, mem=25.9MB
+2026-12-17 01:00:07 [SpawnProcess-1] [INFO] Тест #16: rc=0, time=5.7ms, mem=25.9MB
+2026-12-17 01:00:07 [SpawnProcess-1] [INFO] Тест #17: rc=0, time=5.7ms, mem=25.9MB
+2026-12-17 01:00:07 [SpawnProcess-1] [INFO] Тест #18: rc=0, time=5.7ms, mem=25.9MB
+2026-12-17 01:00:07 [SpawnProcess-1] [INFO] Тест #19: rc=0, time=5.7ms, mem=25.9MB
+2026-12-17 01:00:07 [SpawnProcess-1] [INFO] Тест #20: rc=0, time=5.7ms, mem=25.9MB
+2026-12-17 01:00:07 [SpawnProcess-1] [INFO] Задача 11: тест #1 FAIL (wrong output)
+2026-12-17 01:00:07 [SpawnProcess-1] [INFO] Задача 11: тест #2 FAIL (wrong output)
+2026-12-17 01:00:07 [SpawnProcess-1] [INFO] Задача 11: тест #3 FAIL (wrong output)
+2026-12-17 01:00:07 [SpawnProcess-1] [INFO] Задача 11: тест #4 FAIL (wrong output)
+2026-12-17 01:00:07 [SpawnProcess-1] [INFO] Задача 11: тест #5 FAIL (wrong output)
+2026-12-17 01:00:07 [SpawnProcess-1] [INFO] Задача 11: тест #6 FAIL (wrong output)
+2026-12-17 01:00:07 [SpawnProcess-1] [INFO] Задача 11: тест #7 FAIL (wrong output)
+2026-12-17 01:00:07 [SpawnProcess-1] [INFO] Задача 11: тест #8 FAIL (wrong output)
+2026-12-17 01:00:07 [SpawnProcess-1] [INFO] Задача 11: тест #9 FAIL (wrong output)
+2026-12-17 01:00:07 [SpawnProcess-1] [INFO] Задача 11: тест #10 FAIL (wrong output)
+2026-12-17 01:00:07 [SpawnProcess-1] [INFO] Задача 11: тест #11 FAIL (wrong output)
+2026-12-17 01:00:07 [SpawnProcess-1] [INFO] Задача 11: тест #12 FAIL (wrong output)
+2026-12-17 01:00:07 [SpawnProcess-1] [INFO] Задача 11: тест #13 FAIL (wrong output)
+2026-12-17 01:00:07 [SpawnProcess-1] [INFO] Задача 11: тест #14 FAIL (wrong output)
+2026-12-17 01:00:07 [SpawnProcess-1] [INFO] Задача 11: тест #15 FAIL (wrong output)
+2026-12-17 01:00:07 [SpawnProcess-1] [INFO] Задача 11: тест #16 FAIL (wrong output)
+2026-12-17 01:00:07 [SpawnProcess-1] [INFO] Задача 11: тест #17 FAIL (wrong output)
+2026-12-17 01:00:07 [SpawnProcess-1] [INFO] Задача 11: тест #18 FAIL (wrong output)
+2026-12-17 01:00:07 [SpawnProcess-1] [INFO] Задача 11: тест #19 FAIL (wrong output)
+2026-12-17 01:00:07 [SpawnProcess-1] [INFO] Задача 11: тест #20 FAIL (wrong output)
+2026-12-17 01:00:07 [SpawnProcess-1] [INFO] Задача 11: итог 0/50 (partial)
+2026-12-17 01:00:07 [MainProcess] [INFO] 
+2026-12-17 01:00:07 [MainProcess] [INFO] === Задача 11: Степень числа ===
+2026-12-17 01:00:07 [MainProcess] [INFO] [FAIL] #1: wrong output expected '1\n', got 'sda3\n'
+2026-12-17 01:00:07 [MainProcess] [INFO] [FAIL] #2: wrong output expected '2\n', got 'sda5\n'
+2026-12-17 01:00:07 [MainProcess] [INFO] [FAIL] #3: wrong output expected '2\n', got 'sda6\n'
+2026-12-17 01:00:07 [MainProcess] [INFO] [FAIL] #4: wrong output expected '2\n', got 'sda7\n'
+2026-12-17 01:00:07 [MainProcess] [INFO] [FAIL] #5: wrong output expected '3\n', got 'sda9\n'
+2026-12-17 01:00:07 [MainProcess] [INFO] [FAIL] #6: wrong output expected '3\n', got 'sda12\n'
+2026-12-17 01:00:07 [MainProcess] [INFO] [FAIL] #7: wrong output expected '3\n', got 'sda15\n'
+2026-12-17 01:00:07 [MainProcess] [INFO] [FAIL] #8: wrong output expected '4\n', got 'sda17\n'
+2026-12-17 01:00:07 [MainProcess] [INFO] [FAIL] #9: wrong output expected '4\n', got 'sda25\n'
+2026-12-17 01:00:07 [MainProcess] [INFO] [FAIL] #10: wrong output expected '4\n', got 'sda31\n'
+2026-12-17 01:00:07 [MainProcess] [INFO] [FAIL] #11: wrong output expected '5\n', got 'sda33\n'
+2026-12-17 01:00:07 [MainProcess] [INFO] [FAIL] #12: wrong output expected '5\n', got 'sda63\n'
+2026-12-17 01:00:07 [MainProcess] [INFO] [FAIL] #13: wrong output expected '6\n', got 'sda65\n'
+2026-12-17 01:00:07 [MainProcess] [INFO] [FAIL] #14: wrong output expected '6\n', got 'sda100\n'
+2026-12-17 01:00:07 [MainProcess] [INFO] [FAIL] #15: wrong output expected '7\n', got 'sda255\n'
+2026-12-17 01:00:07 [MainProcess] [INFO] [FAIL] #16: wrong output expected '8\n', got 'sda500\n'
+2026-12-17 01:00:07 [MainProcess] [INFO] [FAIL] #17: wrong output expected '9\n', got 'sda1023\n'
+2026-12-17 01:00:07 [MainProcess] [INFO] [FAIL] #18: wrong output expected '13\n', got 'sda10000\n'
+2026-12-17 01:00:07 [MainProcess] [INFO] [FAIL] #19: wrong output expected '19\n', got 'sda1000000\n'
+2026-12-17 01:00:07 [MainProcess] [INFO] [FAIL] #20: wrong output expected '29\n', got 'sda999999999\n'
+2026-12-17 01:00:07 [MainProcess] [INFO] Результат: 0/50
+2026-12-17 01:00:07 [MainProcess] [INFO] 
+2026-12-17 01:00:07 [MainProcess] [INFO] ИТОГО: 0/50 баллов
+2026-12-17 01:00:07 [MainProcess] [INFO] Задач решено полностью: 0/1
+2026-12-17 01:00:07 [MainProcess] [INFO] Отчёт сохранён в P:\PycharmProjects\Python_VS_Sport\orcestrator\logs\report.json
+2026-12-17 01:00:15 [MainProcess] [INFO] Старт: 1 задач, 8 воркеров
+2026-12-17 01:00:15 [MainProcess] [INFO] Параллельная проверка: 1 задач, 8 воркеров
+2026-12-17 01:00:16 [SpawnProcess-1] [INFO] --- Задача 11: начало проверки (tasks\11)
+2026-12-17 01:00:16 [SpawnProcess-1] [INFO] Задача 11: 20 тестов, максимум 50 баллов, лимиты: 1.0s / 256 МБ
+2026-12-17 01:00:16 [SpawnProcess-1] [DEBUG] Задача 11: код решения — 49 символов, 3 строк
+2026-12-17 01:00:16 [SpawnProcess-1] [WARNING] isolated=True не поддерживается на Windows, откат на последовательный прогон
+2026-12-17 01:00:16 [SpawnProcess-1] [INFO] Тест #1: rc=0, time=4.7ms, mem=25.6MB
+2026-12-17 01:00:16 [SpawnProcess-1] [INFO] Тест #2: rc=0, time=4.7ms, mem=25.6MB
+2026-12-17 01:00:16 [SpawnProcess-1] [INFO] Тест #3: rc=0, time=4.7ms, mem=25.6MB
+2026-12-17 01:00:16 [SpawnProcess-1] [INFO] Тест #4: rc=0, time=4.7ms, mem=25.6MB
+2026-12-17 01:00:16 [SpawnProcess-1] [INFO] Тест #5: rc=0, time=4.7ms, mem=25.6MB
+2026-12-17 01:00:16 [SpawnProcess-1] [INFO] Тест #6: rc=0, time=4.7ms, mem=25.6MB
+2026-12-17 01:00:16 [SpawnProcess-1] [INFO] Тест #7: rc=0, time=4.7ms, mem=25.6MB
+2026-12-17 01:00:16 [SpawnProcess-1] [INFO] Тест #8: rc=0, time=4.7ms, mem=25.6MB
+2026-12-17 01:00:16 [SpawnProcess-1] [INFO] Тест #9: rc=0, time=4.7ms, mem=25.6MB
+2026-12-17 01:00:16 [SpawnProcess-1] [INFO] Тест #10: rc=0, time=4.7ms, mem=25.6MB
+2026-12-17 01:00:16 [SpawnProcess-1] [INFO] Тест #11: rc=0, time=4.7ms, mem=25.6MB
+2026-12-17 01:00:16 [SpawnProcess-1] [INFO] Тест #12: rc=0, time=4.7ms, mem=25.6MB
+2026-12-17 01:00:16 [SpawnProcess-1] [INFO] Тест #13: rc=0, time=4.7ms, mem=25.6MB
+2026-12-17 01:00:16 [SpawnProcess-1] [INFO] Тест #14: rc=0, time=4.7ms, mem=25.6MB
+2026-12-17 01:00:16 [SpawnProcess-1] [INFO] Тест #15: rc=0, time=4.7ms, mem=25.6MB
+2026-12-17 01:00:16 [SpawnProcess-1] [INFO] Тест #16: rc=0, time=4.7ms, mem=25.6MB
+2026-12-17 01:00:16 [SpawnProcess-1] [INFO] Тест #17: rc=0, time=4.7ms, mem=25.6MB
+2026-12-17 01:00:16 [SpawnProcess-1] [INFO] Тест #18: rc=0, time=4.7ms, mem=25.6MB
+2026-12-17 01:00:16 [SpawnProcess-1] [INFO] Тест #19: rc=0, time=4.7ms, mem=25.6MB
+2026-12-17 01:00:16 [SpawnProcess-1] [INFO] Тест #20: rc=0, time=4.7ms, mem=25.6MB
+2026-12-17 01:00:16 [SpawnProcess-1] [INFO] Задача 11: тест #1 FAIL (wrong output)
+2026-12-17 01:00:16 [SpawnProcess-1] [INFO] Задача 11: тест #2 FAIL (wrong output)
+2026-12-17 01:00:16 [SpawnProcess-1] [INFO] Задача 11: тест #3 FAIL (wrong output)
+2026-12-17 01:00:16 [SpawnProcess-1] [INFO] Задача 11: тест #4 FAIL (wrong output)
+2026-12-17 01:00:16 [SpawnProcess-1] [INFO] Задача 11: тест #5 FAIL (wrong output)
+2026-12-17 01:00:16 [SpawnProcess-1] [INFO] Задача 11: тест #6 FAIL (wrong output)
+2026-12-17 01:00:16 [SpawnProcess-1] [INFO] Задача 11: тест #7 FAIL (wrong output)
+2026-12-17 01:00:16 [SpawnProcess-1] [INFO] Задача 11: тест #8 FAIL (wrong output)
+2026-12-17 01:00:16 [SpawnProcess-1] [INFO] Задача 11: тест #9 FAIL (wrong output)
+2026-12-17 01:00:16 [SpawnProcess-1] [INFO] Задача 11: тест #10 FAIL (wrong output)
+2026-12-17 01:00:16 [SpawnProcess-1] [INFO] Задача 11: тест #11 FAIL (wrong output)
+2026-12-17 01:00:16 [SpawnProcess-1] [INFO] Задача 11: тест #12 FAIL (wrong output)
+2026-12-17 01:00:16 [SpawnProcess-1] [INFO] Задача 11: тест #13 FAIL (wrong output)
+2026-12-17 01:00:16 [SpawnProcess-1] [INFO] Задача 11: тест #14 FAIL (wrong output)
+2026-12-17 01:00:16 [SpawnProcess-1] [INFO] Задача 11: тест #15 FAIL (wrong output)
+2026-12-17 01:00:16 [SpawnProcess-1] [INFO] Задача 11: тест #16 FAIL (wrong output)
+2026-12-17 01:00:16 [SpawnProcess-1] [INFO] Задача 11: тест #17 FAIL (wrong output)
+2026-12-17 01:00:16 [SpawnProcess-1] [INFO] Задача 11: тест #18 FAIL (wrong output)
+2026-12-17 01:00:16 [SpawnProcess-1] [INFO] Задача 11: тест #19 FAIL (wrong output)
+2026-12-17 01:00:16 [SpawnProcess-1] [INFO] Задача 11: тест #20 FAIL (wrong output)
+2026-12-17 01:00:16 [SpawnProcess-1] [INFO] Задача 11: итог 0/50 (partial)
+2026-12-17 01:00:16 [MainProcess] [INFO] 
+2026-12-17 01:00:16 [MainProcess] [INFO] === Задача 11: Степень числа ===
+2026-12-17 01:00:16 [MainProcess] [INFO] [FAIL] #1: wrong output expected '1\n', got 'sda3\n'
+2026-12-17 01:00:16 [MainProcess] [INFO] [FAIL] #2: wrong output expected '2\n', got 'sda5\n'
+2026-12-17 01:00:16 [MainProcess] [INFO] [FAIL] #3: wrong output expected '2\n', got 'sda6\n'
+2026-12-17 01:00:16 [MainProcess] [INFO] [FAIL] #4: wrong output expected '2\n', got 'sda7\n'
+2026-12-17 01:00:16 [MainProcess] [INFO] [FAIL] #5: wrong output expected '3\n', got 'sda9\n'
+2026-12-17 01:00:16 [MainProcess] [INFO] [FAIL] #6: wrong output expected '3\n', got 'sda12\n'
+2026-12-17 01:00:16 [MainProcess] [INFO] [FAIL] #7: wrong output expected '3\n', got 'sda15\n'
+2026-12-17 01:00:16 [MainProcess] [INFO] [FAIL] #8: wrong output expected '4\n', got 'sda17\n'
+2026-12-17 01:00:16 [MainProcess] [INFO] [FAIL] #9: wrong output expected '4\n', got 'sda25\n'
+2026-12-17 01:00:16 [MainProcess] [INFO] [FAIL] #10: wrong output expected '4\n', got 'sda31\n'
+2026-12-17 01:00:16 [MainProcess] [INFO] [FAIL] #11: wrong output expected '5\n', got 'sda33\n'
+2026-12-17 01:00:16 [MainProcess] [INFO] [FAIL] #12: wrong output expected '5\n', got 'sda63\n'
+2026-12-17 01:00:16 [MainProcess] [INFO] [FAIL] #13: wrong output expected '6\n', got 'sda65\n'
+2026-12-17 01:00:16 [MainProcess] [INFO] [FAIL] #14: wrong output expected '6\n', got 'sda100\n'
+2026-12-17 01:00:16 [MainProcess] [INFO] [FAIL] #15: wrong output expected '7\n', got 'sda255\n'
+2026-12-17 01:00:16 [MainProcess] [INFO] [FAIL] #16: wrong output expected '8\n', got 'sda500\n'
+2026-12-17 01:00:16 [MainProcess] [INFO] [FAIL] #17: wrong output expected '9\n', got 'sda1023\n'
+2026-12-17 01:00:16 [MainProcess] [INFO] [FAIL] #18: wrong output expected '13\n', got 'sda10000\n'
+2026-12-17 01:00:16 [MainProcess] [INFO] [FAIL] #19: wrong output expected '19\n', got 'sda1000000\n'
+2026-12-17 01:00:16 [MainProcess] [INFO] [FAIL] #20: wrong output expected '29\n', got 'sda999999999\n'
+2026-12-17 01:00:16 [MainProcess] [INFO] Результат: 0/50
+2026-12-17 01:00:16 [MainProcess] [INFO] 
+2026-12-17 01:00:16 [MainProcess] [INFO] ИТОГО: 0/50 баллов
+2026-12-17 01:00:16 [MainProcess] [INFO] Задач решено полностью: 0/1
+2026-12-17 01:00:16 [MainProcess] [INFO] Отчёт сохранён в P:\PycharmProjects\Python_VS_Sport\orcestrator\logs\report.json
+2026-12-17 01:02:21 [MainProcess] [INFO] Старт: 1 задач, 8 воркеров
+2026-12-17 01:02:21 [MainProcess] [INFO] Параллельная проверка: 1 задач, 8 воркеров
+2026-12-17 01:02:21 [SpawnProcess-1] [INFO] --- Задача 11: начало проверки (tasks\11)
+2026-12-17 01:02:21 [SpawnProcess-1] [INFO] Задача 11: 20 тестов, максимум 50 баллов, лимиты: 1.0s / 256 МБ
+2026-12-17 01:02:21 [SpawnProcess-1] [DEBUG] Задача 11: код решения — 49 символов, 3 строк
+2026-12-17 01:02:21 [SpawnProcess-1] [WARNING] isolated=True не поддерживается на Windows, откат на последовательный прогон
+2026-12-17 01:02:21 [SpawnProcess-1] [INFO] Тест #1: rc=0, time=4.6ms, mem=25.6MB
+2026-12-17 01:02:21 [SpawnProcess-1] [INFO] Тест #2: rc=0, time=4.6ms, mem=25.6MB
+2026-12-17 01:02:21 [SpawnProcess-1] [INFO] Тест #3: rc=0, time=4.6ms, mem=25.6MB
+2026-12-17 01:02:21 [SpawnProcess-1] [INFO] Тест #4: rc=0, time=4.6ms, mem=25.6MB
+2026-12-17 01:02:21 [SpawnProcess-1] [INFO] Тест #5: rc=0, time=4.6ms, mem=25.6MB
+2026-12-17 01:02:21 [SpawnProcess-1] [INFO] Тест #6: rc=0, time=4.6ms, mem=25.6MB
+2026-12-17 01:02:21 [SpawnProcess-1] [INFO] Тест #7: rc=0, time=4.6ms, mem=25.6MB
+2026-12-17 01:02:21 [SpawnProcess-1] [INFO] Тест #8: rc=0, time=4.6ms, mem=25.6MB
+2026-12-17 01:02:21 [SpawnProcess-1] [INFO] Тест #9: rc=0, time=4.6ms, mem=25.6MB
+2026-12-17 01:02:21 [SpawnProcess-1] [INFO] Тест #10: rc=0, time=4.6ms, mem=25.6MB
+2026-12-17 01:02:21 [SpawnProcess-1] [INFO] Тест #11: rc=0, time=4.6ms, mem=25.6MB
+2026-12-17 01:02:21 [SpawnProcess-1] [INFO] Тест #12: rc=0, time=4.6ms, mem=25.6MB
+2026-12-17 01:02:21 [SpawnProcess-1] [INFO] Тест #13: rc=0, time=4.6ms, mem=25.6MB
+2026-12-17 01:02:21 [SpawnProcess-1] [INFO] Тест #14: rc=0, time=4.6ms, mem=25.6MB
+2026-12-17 01:02:21 [SpawnProcess-1] [INFO] Тест #15: rc=0, time=4.6ms, mem=25.6MB
+2026-12-17 01:02:21 [SpawnProcess-1] [INFO] Тест #16: rc=0, time=4.6ms, mem=25.6MB
+2026-12-17 01:02:21 [SpawnProcess-1] [INFO] Тест #17: rc=0, time=4.6ms, mem=25.6MB
+2026-12-17 01:02:21 [SpawnProcess-1] [INFO] Тест #18: rc=0, time=4.6ms, mem=25.6MB
+2026-12-17 01:02:21 [SpawnProcess-1] [INFO] Тест #19: rc=0, time=4.6ms, mem=25.6MB
+2026-12-17 01:02:21 [SpawnProcess-1] [INFO] Тест #20: rc=0, time=4.6ms, mem=25.6MB
+2026-12-17 01:02:21 [SpawnProcess-1] [INFO] Задача 11: тест #1 FAIL (wrong output)
+2026-12-17 01:02:21 [SpawnProcess-1] [INFO] Задача 11: тест #2 FAIL (wrong output)
+2026-12-17 01:02:21 [SpawnProcess-1] [INFO] Задача 11: тест #3 FAIL (wrong output)
+2026-12-17 01:02:21 [SpawnProcess-1] [INFO] Задача 11: тест #4 FAIL (wrong output)
+2026-12-17 01:02:21 [SpawnProcess-1] [INFO] Задача 11: тест #5 FAIL (wrong output)
+2026-12-17 01:02:21 [SpawnProcess-1] [INFO] Задача 11: тест #6 FAIL (wrong output)
+2026-12-17 01:02:21 [SpawnProcess-1] [INFO] Задача 11: тест #7 FAIL (wrong output)
+2026-12-17 01:02:21 [SpawnProcess-1] [INFO] Задача 11: тест #8 FAIL (wrong output)
+2026-12-17 01:02:21 [SpawnProcess-1] [INFO] Задача 11: тест #9 FAIL (wrong output)
+2026-12-17 01:02:21 [SpawnProcess-1] [INFO] Задача 11: тест #10 FAIL (wrong output)
+2026-12-17 01:02:21 [SpawnProcess-1] [INFO] Задача 11: тест #11 FAIL (wrong output)
+2026-12-17 01:02:21 [SpawnProcess-1] [INFO] Задача 11: тест #12 FAIL (wrong output)
+2026-12-17 01:02:21 [SpawnProcess-1] [INFO] Задача 11: тест #13 FAIL (wrong output)
+2026-12-17 01:02:21 [SpawnProcess-1] [INFO] Задача 11: тест #14 FAIL (wrong output)
+2026-12-17 01:02:21 [SpawnProcess-1] [INFO] Задача 11: тест #15 FAIL (wrong output)
+2026-12-17 01:02:21 [SpawnProcess-1] [INFO] Задача 11: тест #16 FAIL (wrong output)
+2026-12-17 01:02:21 [SpawnProcess-1] [INFO] Задача 11: тест #17 FAIL (wrong output)
+2026-12-17 01:02:21 [SpawnProcess-1] [INFO] Задача 11: тест #18 FAIL (wrong output)
+2026-12-17 01:02:21 [SpawnProcess-1] [INFO] Задача 11: тест #19 FAIL (wrong output)
+2026-12-17 01:02:21 [SpawnProcess-1] [INFO] Задача 11: тест #20 FAIL (wrong output)
+2026-12-17 01:02:21 [SpawnProcess-1] [INFO] Задача 11: итог 0/50 (partial)
+2026-12-17 01:02:21 [MainProcess] [INFO] 
+2026-12-17 01:02:21 [MainProcess] [INFO] === Задача 11: Степень числа ===
+2026-12-17 01:02:21 [MainProcess] [INFO] [FAIL] #1: wrong output expected '1\n', got 'sda3\n'
+2026-12-17 01:02:21 [MainProcess] [INFO] [FAIL] #2: wrong output expected '2\n', got 'sda5\n'
+2026-12-17 01:02:21 [MainProcess] [INFO] [FAIL] #3: wrong output expected '2\n', got 'sda6\n'
+2026-12-17 01:02:21 [MainProcess] [INFO] [FAIL] #4: wrong output expected '2\n', got 'sda7\n'
+2026-12-17 01:02:21 [MainProcess] [INFO] [FAIL] #5: wrong output expected '3\n', got 'sda9\n'
+2026-12-17 01:02:21 [MainProcess] [INFO] [FAIL] #6: wrong output expected '3\n', got 'sda12\n'
+2026-12-17 01:02:21 [MainProcess] [INFO] [FAIL] #7: wrong output expected '3\n', got 'sda15\n'
+2026-12-17 01:02:21 [MainProcess] [INFO] [FAIL] #8: wrong output expected '4\n', got 'sda17\n'
+2026-12-17 01:02:21 [MainProcess] [INFO] [FAIL] #9: wrong output expected '4\n', got 'sda25\n'
+2026-12-17 01:02:21 [MainProcess] [INFO] [FAIL] #10: wrong output expected '4\n', got 'sda31\n'
+2026-12-17 01:02:21 [MainProcess] [INFO] [FAIL] #11: wrong output expected '5\n', got 'sda33\n'
+2026-12-17 01:02:21 [MainProcess] [INFO] [FAIL] #12: wrong output expected '5\n', got 'sda63\n'
+2026-12-17 01:02:21 [MainProcess] [INFO] [FAIL] #13: wrong output expected '6\n', got 'sda65\n'
+2026-12-17 01:02:21 [MainProcess] [INFO] [FAIL] #14: wrong output expected '6\n', got 'sda100\n'
+2026-12-17 01:02:21 [MainProcess] [INFO] [FAIL] #15: wrong output expected '7\n', got 'sda255\n'
+2026-12-17 01:02:21 [MainProcess] [INFO] [FAIL] #16: wrong output expected '8\n', got 'sda500\n'
+2026-12-17 01:02:21 [MainProcess] [INFO] [FAIL] #17: wrong output expected '9\n', got 'sda1023\n'
+2026-12-17 01:02:21 [MainProcess] [INFO] [FAIL] #18: wrong output expected '13\n', got 'sda10000\n'
+2026-12-17 01:02:21 [MainProcess] [INFO] [FAIL] #19: wrong output expected '19\n', got 'sda1000000\n'
+2026-12-17 01:02:21 [MainProcess] [INFO] [FAIL] #20: wrong output expected '29\n', got 'sda999999999\n'
+2026-12-17 01:02:21 [MainProcess] [INFO] Результат: 0/50
+2026-12-17 01:02:21 [MainProcess] [INFO] 
+2026-12-17 01:02:21 [MainProcess] [INFO] ИТОГО: 0/50 баллов
+2026-12-17 01:02:21 [MainProcess] [INFO] Задач решено полностью: 0/1
+2026-12-17 01:02:21 [MainProcess] [INFO] Отчёт сохранён в P:\PycharmProjects\Python_VS_Sport\orcestrator\logs\report.json
+2026-12-17 01:02:24 [MainProcess] [INFO] Старт: 1 задач, 8 воркеров
+2026-12-17 01:02:24 [MainProcess] [INFO] Параллельная проверка: 1 задач, 8 воркеров
+2026-12-17 01:02:25 [SpawnProcess-1] [INFO] --- Задача 11: начало проверки (tasks\11)
+2026-12-17 01:02:25 [SpawnProcess-1] [INFO] Задача 11: 20 тестов, максимум 50 баллов, лимиты: 1.0s / 256 МБ
+2026-12-17 01:02:25 [SpawnProcess-1] [DEBUG] Задача 11: код решения — 49 символов, 3 строк
+2026-12-17 01:02:25 [SpawnProcess-1] [WARNING] isolated=True не поддерживается на Windows, откат на последовательный прогон
+2026-12-17 01:02:25 [SpawnProcess-1] [INFO] Тест #1: rc=0, time=4.7ms, mem=27.0MB
+2026-12-17 01:02:25 [SpawnProcess-1] [INFO] Тест #2: rc=0, time=4.7ms, mem=27.0MB
+2026-12-17 01:02:25 [SpawnProcess-1] [INFO] Тест #3: rc=0, time=4.7ms, mem=27.0MB
+2026-12-17 01:02:25 [SpawnProcess-1] [INFO] Тест #4: rc=0, time=4.7ms, mem=27.0MB
+2026-12-17 01:02:25 [SpawnProcess-1] [INFO] Тест #5: rc=0, time=4.7ms, mem=27.0MB
+2026-12-17 01:02:25 [SpawnProcess-1] [INFO] Тест #6: rc=0, time=4.7ms, mem=27.0MB
+2026-12-17 01:02:25 [SpawnProcess-1] [INFO] Тест #7: rc=0, time=4.7ms, mem=27.0MB
+2026-12-17 01:02:25 [SpawnProcess-1] [INFO] Тест #8: rc=0, time=4.7ms, mem=27.0MB
+2026-12-17 01:02:25 [SpawnProcess-1] [INFO] Тест #9: rc=0, time=4.7ms, mem=27.0MB
+2026-12-17 01:02:25 [SpawnProcess-1] [INFO] Тест #10: rc=0, time=4.7ms, mem=27.0MB
+2026-12-17 01:02:25 [SpawnProcess-1] [INFO] Тест #11: rc=0, time=4.7ms, mem=27.0MB
+2026-12-17 01:02:25 [SpawnProcess-1] [INFO] Тест #12: rc=0, time=4.7ms, mem=27.0MB
+2026-12-17 01:02:25 [SpawnProcess-1] [INFO] Тест #13: rc=0, time=4.7ms, mem=27.0MB
+2026-12-17 01:02:25 [SpawnProcess-1] [INFO] Тест #14: rc=0, time=4.7ms, mem=27.0MB
+2026-12-17 01:02:25 [SpawnProcess-1] [INFO] Тест #15: rc=0, time=4.7ms, mem=27.0MB
+2026-12-17 01:02:25 [SpawnProcess-1] [INFO] Тест #16: rc=0, time=4.7ms, mem=27.0MB
+2026-12-17 01:02:25 [SpawnProcess-1] [INFO] Тест #17: rc=0, time=4.7ms, mem=27.0MB
+2026-12-17 01:02:25 [SpawnProcess-1] [INFO] Тест #18: rc=0, time=4.7ms, mem=27.0MB
+2026-12-17 01:02:25 [SpawnProcess-1] [INFO] Тест #19: rc=0, time=4.7ms, mem=27.0MB
+2026-12-17 01:02:25 [SpawnProcess-1] [INFO] Тест #20: rc=0, time=4.7ms, mem=27.0MB
+2026-12-17 01:02:25 [SpawnProcess-1] [INFO] Задача 11: тест #1 FAIL (wrong output)
+2026-12-17 01:02:25 [SpawnProcess-1] [INFO] Задача 11: тест #2 FAIL (wrong output)
+2026-12-17 01:02:25 [SpawnProcess-1] [INFO] Задача 11: тест #3 FAIL (wrong output)
+2026-12-17 01:02:25 [SpawnProcess-1] [INFO] Задача 11: тест #4 FAIL (wrong output)
+2026-12-17 01:02:25 [SpawnProcess-1] [INFO] Задача 11: тест #5 FAIL (wrong output)
+2026-12-17 01:02:25 [SpawnProcess-1] [INFO] Задача 11: тест #6 FAIL (wrong output)
+2026-12-17 01:02:25 [SpawnProcess-1] [INFO] Задача 11: тест #7 FAIL (wrong output)
+2026-12-17 01:02:25 [SpawnProcess-1] [INFO] Задача 11: тест #8 FAIL (wrong output)
+2026-12-17 01:02:25 [SpawnProcess-1] [INFO] Задача 11: тест #9 FAIL (wrong output)
+2026-12-17 01:02:25 [SpawnProcess-1] [INFO] Задача 11: тест #10 FAIL (wrong output)
+2026-12-17 01:02:25 [SpawnProcess-1] [INFO] Задача 11: тест #11 FAIL (wrong output)
+2026-12-17 01:02:25 [SpawnProcess-1] [INFO] Задача 11: тест #12 FAIL (wrong output)
+2026-12-17 01:02:25 [SpawnProcess-1] [INFO] Задача 11: тест #13 FAIL (wrong output)
+2026-12-17 01:02:25 [SpawnProcess-1] [INFO] Задача 11: тест #14 FAIL (wrong output)
+2026-12-17 01:02:25 [SpawnProcess-1] [INFO] Задача 11: тест #15 FAIL (wrong output)
+2026-12-17 01:02:25 [SpawnProcess-1] [INFO] Задача 11: тест #16 FAIL (wrong output)
+2026-12-17 01:02:25 [SpawnProcess-1] [INFO] Задача 11: тест #17 FAIL (wrong output)
+2026-12-17 01:02:25 [SpawnProcess-1] [INFO] Задача 11: тест #18 FAIL (wrong output)
+2026-12-17 01:02:25 [SpawnProcess-1] [INFO] Задача 11: тест #19 FAIL (wrong output)
+2026-12-17 01:02:25 [SpawnProcess-1] [INFO] Задача 11: тест #20 FAIL (wrong output)
+2026-12-17 01:02:25 [SpawnProcess-1] [INFO] Задача 11: итог 0/50 (partial)
+2026-12-17 01:02:25 [MainProcess] [INFO] 
+2026-12-17 01:02:25 [MainProcess] [INFO] === Задача 11: Степень числа ===
+2026-12-17 01:02:25 [MainProcess] [INFO] [FAIL] #1: wrong output expected '1\n', got 'sda3\n'
+2026-12-17 01:02:25 [MainProcess] [INFO] [FAIL] #2: wrong output expected '2\n', got 'sda5\n'
+2026-12-17 01:02:25 [MainProcess] [INFO] [FAIL] #3: wrong output expected '2\n', got 'sda6\n'
+2026-12-17 01:02:25 [MainProcess] [INFO] [FAIL] #4: wrong output expected '2\n', got 'sda7\n'
+2026-12-17 01:02:25 [MainProcess] [INFO] [FAIL] #5: wrong output expected '3\n', got 'sda9\n'
+2026-12-17 01:02:25 [MainProcess] [INFO] [FAIL] #6: wrong output expected '3\n', got 'sda12\n'
+2026-12-17 01:02:25 [MainProcess] [INFO] [FAIL] #7: wrong output expected '3\n', got 'sda15\n'
+2026-12-17 01:02:25 [MainProcess] [INFO] [FAIL] #8: wrong output expected '4\n', got 'sda17\n'
+2026-12-17 01:02:25 [MainProcess] [INFO] [FAIL] #9: wrong output expected '4\n', got 'sda25\n'
+2026-12-17 01:02:25 [MainProcess] [INFO] [FAIL] #10: wrong output expected '4\n', got 'sda31\n'
+2026-12-17 01:02:25 [MainProcess] [INFO] [FAIL] #11: wrong output expected '5\n', got 'sda33\n'
+2026-12-17 01:02:25 [MainProcess] [INFO] [FAIL] #12: wrong output expected '5\n', got 'sda63\n'
+2026-12-17 01:02:25 [MainProcess] [INFO] [FAIL] #13: wrong output expected '6\n', got 'sda65\n'
+2026-12-17 01:02:25 [MainProcess] [INFO] [FAIL] #14: wrong output expected '6\n', got 'sda100\n'
+2026-12-17 01:02:25 [MainProcess] [INFO] [FAIL] #15: wrong output expected '7\n', got 'sda255\n'
+2026-12-17 01:02:25 [MainProcess] [INFO] [FAIL] #16: wrong output expected '8\n', got 'sda500\n'
+2026-12-17 01:02:25 [MainProcess] [INFO] [FAIL] #17: wrong output expected '9\n', got 'sda1023\n'
+2026-12-17 01:02:25 [MainProcess] [INFO] [FAIL] #18: wrong output expected '13\n', got 'sda10000\n'
+2026-12-17 01:02:25 [MainProcess] [INFO] [FAIL] #19: wrong output expected '19\n', got 'sda1000000\n'
+2026-12-17 01:02:25 [MainProcess] [INFO] [FAIL] #20: wrong output expected '29\n', got 'sda999999999\n'
+2026-12-17 01:02:25 [MainProcess] [INFO] Результат: 0/50
+2026-12-17 01:02:25 [MainProcess] [INFO] 
+2026-12-17 01:02:25 [MainProcess] [INFO] ИТОГО: 0/50 баллов
+2026-12-17 01:02:25 [MainProcess] [INFO] Задач решено полностью: 0/1
+2026-12-17 01:02:25 [MainProcess] [INFO] Отчёт сохранён в P:\PycharmProjects\Python_VS_Sport\orcestrator\logs\report.json
+2026-12-17 01:02:35 [MainProcess] [INFO] Старт: 1 задач, 8 воркеров
+2026-12-17 01:02:35 [MainProcess] [INFO] Параллельная проверка: 1 задач, 8 воркеров
+2026-12-17 01:02:35 [SpawnProcess-1] [INFO] --- Задача 11: начало проверки (tasks\11)
+2026-12-17 01:02:35 [SpawnProcess-1] [INFO] Задача 11: 20 тестов, максимум 50 баллов, лимиты: 1.0s / 256 МБ
+2026-12-17 01:02:35 [SpawnProcess-1] [DEBUG] Задача 11: код решения — 49 символов, 3 строк
+2026-12-17 01:02:35 [SpawnProcess-1] [WARNING] isolated=True не поддерживается на Windows, откат на последовательный прогон
+2026-12-17 01:02:35 [SpawnProcess-1] [INFO] Тест #1: rc=0, time=4.6ms, mem=26.0MB
+2026-12-17 01:02:35 [SpawnProcess-1] [INFO] Тест #2: rc=0, time=4.6ms, mem=26.0MB
+2026-12-17 01:02:35 [SpawnProcess-1] [INFO] Тест #3: rc=0, time=4.6ms, mem=26.0MB
+2026-12-17 01:02:35 [SpawnProcess-1] [INFO] Тест #4: rc=0, time=4.6ms, mem=26.0MB
+2026-12-17 01:02:35 [SpawnProcess-1] [INFO] Тест #5: rc=0, time=4.6ms, mem=26.0MB
+2026-12-17 01:02:35 [SpawnProcess-1] [INFO] Тест #6: rc=0, time=4.6ms, mem=26.0MB
+2026-12-17 01:02:35 [SpawnProcess-1] [INFO] Тест #7: rc=0, time=4.6ms, mem=26.0MB
+2026-12-17 01:02:35 [SpawnProcess-1] [INFO] Тест #8: rc=0, time=4.6ms, mem=26.0MB
+2026-12-17 01:02:35 [SpawnProcess-1] [INFO] Тест #9: rc=0, time=4.6ms, mem=26.0MB
+2026-12-17 01:02:35 [SpawnProcess-1] [INFO] Тест #10: rc=0, time=4.6ms, mem=26.0MB
+2026-12-17 01:02:35 [SpawnProcess-1] [INFO] Тест #11: rc=0, time=4.6ms, mem=26.0MB
+2026-12-17 01:02:35 [SpawnProcess-1] [INFO] Тест #12: rc=0, time=4.6ms, mem=26.0MB
+2026-12-17 01:02:35 [SpawnProcess-1] [INFO] Тест #13: rc=0, time=4.6ms, mem=26.0MB
+2026-12-17 01:02:35 [SpawnProcess-1] [INFO] Тест #14: rc=0, time=4.6ms, mem=26.0MB
+2026-12-17 01:02:35 [SpawnProcess-1] [INFO] Тест #15: rc=0, time=4.6ms, mem=26.0MB
+2026-12-17 01:02:35 [SpawnProcess-1] [INFO] Тест #16: rc=0, time=4.6ms, mem=26.0MB
+2026-12-17 01:02:35 [SpawnProcess-1] [INFO] Тест #17: rc=0, time=4.6ms, mem=26.0MB
+2026-12-17 01:02:35 [SpawnProcess-1] [INFO] Тест #18: rc=0, time=4.6ms, mem=26.0MB
+2026-12-17 01:02:35 [SpawnProcess-1] [INFO] Тест #19: rc=0, time=4.6ms, mem=26.0MB
+2026-12-17 01:02:35 [SpawnProcess-1] [INFO] Тест #20: rc=0, time=4.6ms, mem=26.0MB
+2026-12-17 01:02:35 [SpawnProcess-1] [INFO] Задача 11: тест #1 FAIL (wrong output)
+2026-12-17 01:02:35 [SpawnProcess-1] [INFO] Задача 11: тест #2 FAIL (wrong output)
+2026-12-17 01:02:35 [SpawnProcess-1] [INFO] Задача 11: тест #3 FAIL (wrong output)
+2026-12-17 01:02:35 [SpawnProcess-1] [INFO] Задача 11: тест #4 FAIL (wrong output)
+2026-12-17 01:02:35 [SpawnProcess-1] [INFO] Задача 11: тест #5 FAIL (wrong output)
+2026-12-17 01:02:35 [SpawnProcess-1] [INFO] Задача 11: тест #6 FAIL (wrong output)
+2026-12-17 01:02:35 [SpawnProcess-1] [INFO] Задача 11: тест #7 FAIL (wrong output)
+2026-12-17 01:02:35 [SpawnProcess-1] [INFO] Задача 11: тест #8 FAIL (wrong output)
+2026-12-17 01:02:35 [SpawnProcess-1] [INFO] Задача 11: тест #9 FAIL (wrong output)
+2026-12-17 01:02:35 [SpawnProcess-1] [INFO] Задача 11: тест #10 FAIL (wrong output)
+2026-12-17 01:02:35 [SpawnProcess-1] [INFO] Задача 11: тест #11 FAIL (wrong output)
+2026-12-17 01:02:35 [SpawnProcess-1] [INFO] Задача 11: тест #12 FAIL (wrong output)
+2026-12-17 01:02:35 [SpawnProcess-1] [INFO] Задача 11: тест #13 FAIL (wrong output)
+2026-12-17 01:02:35 [SpawnProcess-1] [INFO] Задача 11: тест #14 FAIL (wrong output)
+2026-12-17 01:02:35 [SpawnProcess-1] [INFO] Задача 11: тест #15 FAIL (wrong output)
+2026-12-17 01:02:35 [SpawnProcess-1] [INFO] Задача 11: тест #16 FAIL (wrong output)
+2026-12-17 01:02:35 [SpawnProcess-1] [INFO] Задача 11: тест #17 FAIL (wrong output)
+2026-12-17 01:02:35 [SpawnProcess-1] [INFO] Задача 11: тест #18 FAIL (wrong output)
+2026-12-17 01:02:35 [SpawnProcess-1] [INFO] Задача 11: тест #19 FAIL (wrong output)
+2026-12-17 01:02:35 [SpawnProcess-1] [INFO] Задача 11: тест #20 FAIL (wrong output)
+2026-12-17 01:02:35 [SpawnProcess-1] [INFO] Задача 11: итог 0/50 (partial)
+2026-12-17 01:02:36 [MainProcess] [INFO] 
+2026-12-17 01:02:36 [MainProcess] [INFO] === Задача 11: Степень числа ===
+2026-12-17 01:02:36 [MainProcess] [INFO] [FAIL] #1: wrong output expected '1\n', got 'sda3\n'
+2026-12-17 01:02:36 [MainProcess] [INFO] [FAIL] #2: wrong output expected '2\n', got 'sda5\n'
+2026-12-17 01:02:36 [MainProcess] [INFO] [FAIL] #3: wrong output expected '2\n', got 'sda6\n'
+2026-12-17 01:02:36 [MainProcess] [INFO] [FAIL] #4: wrong output expected '2\n', got 'sda7\n'
+2026-12-17 01:02:36 [MainProcess] [INFO] [FAIL] #5: wrong output expected '3\n', got 'sda9\n'
+2026-12-17 01:02:36 [MainProcess] [INFO] [FAIL] #6: wrong output expected '3\n', got 'sda12\n'
+2026-12-17 01:02:36 [MainProcess] [INFO] [FAIL] #7: wrong output expected '3\n', got 'sda15\n'
+2026-12-17 01:02:36 [MainProcess] [INFO] [FAIL] #8: wrong output expected '4\n', got 'sda17\n'
+2026-12-17 01:02:36 [MainProcess] [INFO] [FAIL] #9: wrong output expected '4\n', got 'sda25\n'
+2026-12-17 01:02:36 [MainProcess] [INFO] [FAIL] #10: wrong output expected '4\n', got 'sda31\n'
+2026-12-17 01:02:36 [MainProcess] [INFO] [FAIL] #11: wrong output expected '5\n', got 'sda33\n'
+2026-12-17 01:02:36 [MainProcess] [INFO] [FAIL] #12: wrong output expected '5\n', got 'sda63\n'
+2026-12-17 01:02:36 [MainProcess] [INFO] [FAIL] #13: wrong output expected '6\n', got 'sda65\n'
+2026-12-17 01:02:36 [MainProcess] [INFO] [FAIL] #14: wrong output expected '6\n', got 'sda100\n'
+2026-12-17 01:02:36 [MainProcess] [INFO] [FAIL] #15: wrong output expected '7\n', got 'sda255\n'
+2026-12-17 01:02:36 [MainProcess] [INFO] [FAIL] #16: wrong output expected '8\n', got 'sda500\n'
+2026-12-17 01:02:36 [MainProcess] [INFO] [FAIL] #17: wrong output expected '9\n', got 'sda1023\n'
+2026-12-17 01:02:36 [MainProcess] [INFO] [FAIL] #18: wrong output expected '13\n', got 'sda10000\n'
+2026-12-17 01:02:36 [MainProcess] [INFO] [FAIL] #19: wrong output expected '19\n', got 'sda1000000\n'
+2026-12-17 01:02:36 [MainProcess] [INFO] [FAIL] #20: wrong output expected '29\n', got 'sda999999999\n'
+2026-12-17 01:02:36 [MainProcess] [INFO] Результат: 0/50
+2026-12-17 01:02:36 [MainProcess] [INFO] 
+2026-12-17 01:02:36 [MainProcess] [INFO] ИТОГО: 0/50 баллов
+2026-12-17 01:02:36 [MainProcess] [INFO] Задач решено полностью: 0/1
+2026-12-17 01:02:36 [MainProcess] [INFO] Отчёт сохранён в P:\PycharmProjects\Python_VS_Sport\orcestrator\logs\report.json
+2026-12-17 01:03:50 [MainProcess] [INFO] Старт: 1 задач, 8 воркеров
+2026-12-17 01:03:50 [MainProcess] [INFO] Параллельная проверка: 1 задач, 8 воркеров
+2026-12-17 01:03:50 [SpawnProcess-1] [INFO] --- Задача 11: начало проверки (tasks\11)
+2026-12-17 01:03:50 [SpawnProcess-1] [INFO] Задача 11: 20 тестов, максимум 50 баллов, лимиты: 1.0s / 256 МБ
+2026-12-17 01:03:50 [SpawnProcess-1] [DEBUG] Задача 11: код решения — 49 символов, 3 строк
+2026-12-17 01:03:50 [SpawnProcess-1] [WARNING] isolated=True не поддерживается на Windows, откат на последовательный прогон
+2026-12-17 01:03:50 [SpawnProcess-1] [INFO] Тест #1: rc=0, time=4.9ms, mem=25.9MB
+2026-12-17 01:03:50 [SpawnProcess-1] [INFO] Тест #2: rc=0, time=4.9ms, mem=25.9MB
+2026-12-17 01:03:50 [SpawnProcess-1] [INFO] Тест #3: rc=0, time=4.9ms, mem=25.9MB
+2026-12-17 01:03:50 [SpawnProcess-1] [INFO] Тест #4: rc=0, time=4.9ms, mem=25.9MB
+2026-12-17 01:03:50 [SpawnProcess-1] [INFO] Тест #5: rc=0, time=4.9ms, mem=25.9MB
+2026-12-17 01:03:50 [SpawnProcess-1] [INFO] Тест #6: rc=0, time=4.9ms, mem=25.9MB
+2026-12-17 01:03:50 [SpawnProcess-1] [INFO] Тест #7: rc=0, time=4.9ms, mem=25.9MB
+2026-12-17 01:03:50 [SpawnProcess-1] [INFO] Тест #8: rc=0, time=4.9ms, mem=25.9MB
+2026-12-17 01:03:50 [SpawnProcess-1] [INFO] Тест #9: rc=0, time=4.9ms, mem=25.9MB
+2026-12-17 01:03:50 [SpawnProcess-1] [INFO] Тест #10: rc=0, time=4.9ms, mem=25.9MB
+2026-12-17 01:03:50 [SpawnProcess-1] [INFO] Тест #11: rc=0, time=4.9ms, mem=25.9MB
+2026-12-17 01:03:50 [SpawnProcess-1] [INFO] Тест #12: rc=0, time=4.9ms, mem=25.9MB
+2026-12-17 01:03:50 [SpawnProcess-1] [INFO] Тест #13: rc=0, time=4.9ms, mem=25.9MB
+2026-12-17 01:03:50 [SpawnProcess-1] [INFO] Тест #14: rc=0, time=4.9ms, mem=25.9MB
+2026-12-17 01:03:50 [SpawnProcess-1] [INFO] Тест #15: rc=0, time=4.9ms, mem=25.9MB
+2026-12-17 01:03:50 [SpawnProcess-1] [INFO] Тест #16: rc=0, time=4.9ms, mem=25.9MB
+2026-12-17 01:03:50 [SpawnProcess-1] [INFO] Тест #17: rc=0, time=4.9ms, mem=25.9MB
+2026-12-17 01:03:50 [SpawnProcess-1] [INFO] Тест #18: rc=0, time=4.9ms, mem=25.9MB
+2026-12-17 01:03:50 [SpawnProcess-1] [INFO] Тест #19: rc=0, time=4.9ms, mem=25.9MB
+2026-12-17 01:03:50 [SpawnProcess-1] [INFO] Тест #20: rc=0, time=4.9ms, mem=25.9MB
+2026-12-17 01:03:50 [SpawnProcess-1] [INFO] Задача 11: тест #1 FAIL (wrong output)
+2026-12-17 01:03:50 [SpawnProcess-1] [INFO] Задача 11: тест #2 FAIL (wrong output)
+2026-12-17 01:03:50 [SpawnProcess-1] [INFO] Задача 11: тест #3 FAIL (wrong output)
+2026-12-17 01:03:50 [SpawnProcess-1] [INFO] Задача 11: тест #4 FAIL (wrong output)
+2026-12-17 01:03:50 [SpawnProcess-1] [INFO] Задача 11: тест #5 FAIL (wrong output)
+2026-12-17 01:03:50 [SpawnProcess-1] [INFO] Задача 11: тест #6 FAIL (wrong output)
+2026-12-17 01:03:50 [SpawnProcess-1] [INFO] Задача 11: тест #7 FAIL (wrong output)
+2026-12-17 01:03:50 [SpawnProcess-1] [INFO] Задача 11: тест #8 FAIL (wrong output)
+2026-12-17 01:03:50 [SpawnProcess-1] [INFO] Задача 11: тест #9 FAIL (wrong output)
+2026-12-17 01:03:50 [SpawnProcess-1] [INFO] Задача 11: тест #10 FAIL (wrong output)
+2026-12-17 01:03:50 [SpawnProcess-1] [INFO] Задача 11: тест #11 FAIL (wrong output)
+2026-12-17 01:03:50 [SpawnProcess-1] [INFO] Задача 11: тест #12 FAIL (wrong output)
+2026-12-17 01:03:50 [SpawnProcess-1] [INFO] Задача 11: тест #13 FAIL (wrong output)
+2026-12-17 01:03:50 [SpawnProcess-1] [INFO] Задача 11: тест #14 FAIL (wrong output)
+2026-12-17 01:03:50 [SpawnProcess-1] [INFO] Задача 11: тест #15 FAIL (wrong output)
+2026-12-17 01:03:50 [SpawnProcess-1] [INFO] Задача 11: тест #16 FAIL (wrong output)
+2026-12-17 01:03:50 [SpawnProcess-1] [INFO] Задача 11: тест #17 FAIL (wrong output)
+2026-12-17 01:03:50 [SpawnProcess-1] [INFO] Задача 11: тест #18 FAIL (wrong output)
+2026-12-17 01:03:50 [SpawnProcess-1] [INFO] Задача 11: тест #19 FAIL (wrong output)
+2026-12-17 01:03:50 [SpawnProcess-1] [INFO] Задача 11: тест #20 FAIL (wrong output)
+2026-12-17 01:03:50 [SpawnProcess-1] [INFO] Задача 11: итог 0/50 (partial)
+2026-12-17 01:03:50 [MainProcess] [INFO] 
+2026-12-17 01:03:50 [MainProcess] [INFO] === Задача 11: Степень числа ===
+2026-12-17 01:03:50 [MainProcess] [INFO] [FAIL] #1: wrong output expected '1\n', got 'sda3\n'
+2026-12-17 01:03:50 [MainProcess] [INFO] [FAIL] #2: wrong output expected '2\n', got 'sda5\n'
+2026-12-17 01:03:50 [MainProcess] [INFO] [FAIL] #3: wrong output expected '2\n', got 'sda6\n'
+2026-12-17 01:03:50 [MainProcess] [INFO] [FAIL] #4: wrong output expected '2\n', got 'sda7\n'
+2026-12-17 01:03:50 [MainProcess] [INFO] [FAIL] #5: wrong output expected '3\n', got 'sda9\n'
+2026-12-17 01:03:50 [MainProcess] [INFO] [FAIL] #6: wrong output expected '3\n', got 'sda12\n'
+2026-12-17 01:03:50 [MainProcess] [INFO] [FAIL] #7: wrong output expected '3\n', got 'sda15\n'
+2026-12-17 01:03:50 [MainProcess] [INFO] [FAIL] #8: wrong output expected '4\n', got 'sda17\n'
+2026-12-17 01:03:50 [MainProcess] [INFO] [FAIL] #9: wrong output expected '4\n', got 'sda25\n'
+2026-12-17 01:03:50 [MainProcess] [INFO] [FAIL] #10: wrong output expected '4\n', got 'sda31\n'
+2026-12-17 01:03:50 [MainProcess] [INFO] [FAIL] #11: wrong output expected '5\n', got 'sda33\n'
+2026-12-17 01:03:50 [MainProcess] [INFO] [FAIL] #12: wrong output expected '5\n', got 'sda63\n'
+2026-12-17 01:03:50 [MainProcess] [INFO] [FAIL] #13: wrong output expected '6\n', got 'sda65\n'
+2026-12-17 01:03:50 [MainProcess] [INFO] [FAIL] #14: wrong output expected '6\n', got 'sda100\n'
+2026-12-17 01:03:50 [MainProcess] [INFO] [FAIL] #15: wrong output expected '7\n', got 'sda255\n'
+2026-12-17 01:03:50 [MainProcess] [INFO] [FAIL] #16: wrong output expected '8\n', got 'sda500\n'
+2026-12-17 01:03:50 [MainProcess] [INFO] [FAIL] #17: wrong output expected '9\n', got 'sda1023\n'
+2026-12-17 01:03:50 [MainProcess] [INFO] [FAIL] #18: wrong output expected '13\n', got 'sda10000\n'
+2026-12-17 01:03:50 [MainProcess] [INFO] [FAIL] #19: wrong output expected '19\n', got 'sda1000000\n'
+2026-12-17 01:03:50 [MainProcess] [INFO] [FAIL] #20: wrong output expected '29\n', got 'sda999999999\n'
+2026-12-17 01:03:50 [MainProcess] [INFO] Результат: 0/50
+2026-12-17 01:03:50 [MainProcess] [INFO] 
+2026-12-17 01:03:50 [MainProcess] [INFO] ИТОГО: 0/50 баллов
+2026-12-17 01:03:50 [MainProcess] [INFO] Задач решено полностью: 0/1
+2026-12-17 01:03:50 [MainProcess] [INFO] Отчёт сохранён в P:\PycharmProjects\Python_VS_Sport\orcestrator\logs\report.json
+2026-12-17 01:04:03 [MainProcess] [INFO] Старт: 1 задач, 8 воркеров
+2026-12-17 01:04:03 [MainProcess] [INFO] Параллельная проверка: 1 задач, 8 воркеров
+2026-12-17 01:04:03 [SpawnProcess-1] [INFO] --- Задача 11: начало проверки (tasks\11)
+2026-12-17 01:04:03 [SpawnProcess-1] [INFO] Задача 11: 20 тестов, максимум 50 баллов, лимиты: 1.0s / 256 МБ
+2026-12-17 01:04:03 [SpawnProcess-1] [DEBUG] Задача 11: код решения — 49 символов, 3 строк
+2026-12-17 01:04:03 [SpawnProcess-1] [WARNING] isolated=True не поддерживается на Windows, откат на последовательный прогон
+2026-12-17 01:04:03 [SpawnProcess-1] [INFO] Тест #1: rc=0, time=4.8ms, mem=26.5MB
+2026-12-17 01:04:03 [SpawnProcess-1] [INFO] Тест #2: rc=0, time=4.8ms, mem=26.5MB
+2026-12-17 01:04:03 [SpawnProcess-1] [INFO] Тест #3: rc=0, time=4.8ms, mem=26.5MB
+2026-12-17 01:04:03 [SpawnProcess-1] [INFO] Тест #4: rc=0, time=4.8ms, mem=26.5MB
+2026-12-17 01:04:03 [SpawnProcess-1] [INFO] Тест #5: rc=0, time=4.8ms, mem=26.5MB
+2026-12-17 01:04:03 [SpawnProcess-1] [INFO] Тест #6: rc=0, time=4.8ms, mem=26.5MB
+2026-12-17 01:04:03 [SpawnProcess-1] [INFO] Тест #7: rc=0, time=4.8ms, mem=26.5MB
+2026-12-17 01:04:03 [SpawnProcess-1] [INFO] Тест #8: rc=0, time=4.8ms, mem=26.5MB
+2026-12-17 01:04:03 [SpawnProcess-1] [INFO] Тест #9: rc=0, time=4.8ms, mem=26.5MB
+2026-12-17 01:04:03 [SpawnProcess-1] [INFO] Тест #10: rc=0, time=4.8ms, mem=26.5MB
+2026-12-17 01:04:03 [SpawnProcess-1] [INFO] Тест #11: rc=0, time=4.8ms, mem=26.5MB
+2026-12-17 01:04:03 [SpawnProcess-1] [INFO] Тест #12: rc=0, time=4.8ms, mem=26.5MB
+2026-12-17 01:04:03 [SpawnProcess-1] [INFO] Тест #13: rc=0, time=4.8ms, mem=26.5MB
+2026-12-17 01:04:03 [SpawnProcess-1] [INFO] Тест #14: rc=0, time=4.8ms, mem=26.5MB
+2026-12-17 01:04:03 [SpawnProcess-1] [INFO] Тест #15: rc=0, time=4.8ms, mem=26.5MB
+2026-12-17 01:04:03 [SpawnProcess-1] [INFO] Тест #16: rc=0, time=4.8ms, mem=26.5MB
+2026-12-17 01:04:03 [SpawnProcess-1] [INFO] Тест #17: rc=0, time=4.8ms, mem=26.5MB
+2026-12-17 01:04:03 [SpawnProcess-1] [INFO] Тест #18: rc=0, time=4.8ms, mem=26.5MB
+2026-12-17 01:04:03 [SpawnProcess-1] [INFO] Тест #19: rc=0, time=4.8ms, mem=26.5MB
+2026-12-17 01:04:03 [SpawnProcess-1] [INFO] Тест #20: rc=0, time=4.8ms, mem=26.5MB
+2026-12-17 01:04:03 [SpawnProcess-1] [INFO] Задача 11: тест #1 FAIL (wrong output)
+2026-12-17 01:04:03 [SpawnProcess-1] [INFO] Задача 11: тест #2 FAIL (wrong output)
+2026-12-17 01:04:03 [SpawnProcess-1] [INFO] Задача 11: тест #3 FAIL (wrong output)
+2026-12-17 01:04:03 [SpawnProcess-1] [INFO] Задача 11: тест #4 FAIL (wrong output)
+2026-12-17 01:04:03 [SpawnProcess-1] [INFO] Задача 11: тест #5 FAIL (wrong output)
+2026-12-17 01:04:03 [SpawnProcess-1] [INFO] Задача 11: тест #6 FAIL (wrong output)
+2026-12-17 01:04:03 [SpawnProcess-1] [INFO] Задача 11: тест #7 FAIL (wrong output)
+2026-12-17 01:04:03 [SpawnProcess-1] [INFO] Задача 11: тест #8 FAIL (wrong output)
+2026-12-17 01:04:03 [SpawnProcess-1] [INFO] Задача 11: тест #9 FAIL (wrong output)
+2026-12-17 01:04:03 [SpawnProcess-1] [INFO] Задача 11: тест #10 FAIL (wrong output)
+2026-12-17 01:04:03 [SpawnProcess-1] [INFO] Задача 11: тест #11 FAIL (wrong output)
+2026-12-17 01:04:03 [SpawnProcess-1] [INFO] Задача 11: тест #12 FAIL (wrong output)
+2026-12-17 01:04:03 [SpawnProcess-1] [INFO] Задача 11: тест #13 FAIL (wrong output)
+2026-12-17 01:04:03 [SpawnProcess-1] [INFO] Задача 11: тест #14 FAIL (wrong output)
+2026-12-17 01:04:03 [SpawnProcess-1] [INFO] Задача 11: тест #15 FAIL (wrong output)
+2026-12-17 01:04:03 [SpawnProcess-1] [INFO] Задача 11: тест #16 FAIL (wrong output)
+2026-12-17 01:04:03 [SpawnProcess-1] [INFO] Задача 11: тест #17 FAIL (wrong output)
+2026-12-17 01:04:03 [SpawnProcess-1] [INFO] Задача 11: тест #18 FAIL (wrong output)
+2026-12-17 01:04:03 [SpawnProcess-1] [INFO] Задача 11: тест #19 FAIL (wrong output)
+2026-12-17 01:04:03 [SpawnProcess-1] [INFO] Задача 11: тест #20 FAIL (wrong output)
+2026-12-17 01:04:03 [SpawnProcess-1] [INFO] Задача 11: итог 0/50 (partial)
+2026-12-17 01:04:03 [MainProcess] [INFO] 
+2026-12-17 01:04:03 [MainProcess] [INFO] === Задача 11: Степень числа ===
+2026-12-17 01:04:03 [MainProcess] [INFO] [FAIL] #1: wrong output expected '1\n', got 'sda3\n'
+2026-12-17 01:04:03 [MainProcess] [INFO] [FAIL] #2: wrong output expected '2\n', got 'sda5\n'
+2026-12-17 01:04:03 [MainProcess] [INFO] [FAIL] #3: wrong output expected '2\n', got 'sda6\n'
+2026-12-17 01:04:03 [MainProcess] [INFO] [FAIL] #4: wrong output expected '2\n', got 'sda7\n'
+2026-12-17 01:04:03 [MainProcess] [INFO] [FAIL] #5: wrong output expected '3\n', got 'sda9\n'
+2026-12-17 01:04:03 [MainProcess] [INFO] [FAIL] #6: wrong output expected '3\n', got 'sda12\n'
+2026-12-17 01:04:03 [MainProcess] [INFO] [FAIL] #7: wrong output expected '3\n', got 'sda15\n'
+2026-12-17 01:04:03 [MainProcess] [INFO] [FAIL] #8: wrong output expected '4\n', got 'sda17\n'
+2026-12-17 01:04:03 [MainProcess] [INFO] [FAIL] #9: wrong output expected '4\n', got 'sda25\n'
+2026-12-17 01:04:03 [MainProcess] [INFO] [FAIL] #10: wrong output expected '4\n', got 'sda31\n'
+2026-12-17 01:04:03 [MainProcess] [INFO] [FAIL] #11: wrong output expected '5\n', got 'sda33\n'
+2026-12-17 01:04:03 [MainProcess] [INFO] [FAIL] #12: wrong output expected '5\n', got 'sda63\n'
+2026-12-17 01:04:03 [MainProcess] [INFO] [FAIL] #13: wrong output expected '6\n', got 'sda65\n'
+2026-12-17 01:04:03 [MainProcess] [INFO] [FAIL] #14: wrong output expected '6\n', got 'sda100\n'
+2026-12-17 01:04:03 [MainProcess] [INFO] [FAIL] #15: wrong output expected '7\n', got 'sda255\n'
+2026-12-17 01:04:03 [MainProcess] [INFO] [FAIL] #16: wrong output expected '8\n', got 'sda500\n'
+2026-12-17 01:04:03 [MainProcess] [INFO] [FAIL] #17: wrong output expected '9\n', got 'sda1023\n'
+2026-12-17 01:04:03 [MainProcess] [INFO] [FAIL] #18: wrong output expected '13\n', got 'sda10000\n'
+2026-12-17 01:04:03 [MainProcess] [INFO] [FAIL] #19: wrong output expected '19\n', got 'sda1000000\n'
+2026-12-17 01:04:03 [MainProcess] [INFO] [FAIL] #20: wrong output expected '29\n', got 'sda999999999\n'
+2026-12-17 01:04:03 [MainProcess] [INFO] Результат: 0/50
+2026-12-17 01:04:03 [MainProcess] [INFO] 
+2026-12-17 01:04:03 [MainProcess] [INFO] ИТОГО: 0/50 баллов
+2026-12-17 01:04:03 [MainProcess] [INFO] Задач решено полностью: 0/1
+2026-12-17 01:04:03 [MainProcess] [INFO] Отчёт сохранён в P:\PycharmProjects\Python_VS_Sport\orcestrator\logs\report.json
