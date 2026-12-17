@@ -171,6 +171,30 @@
     <div class="tab-content" data-tab="judges">
         <div class="admin-panel">
             <div class="admin-panel-head">
+                <div class="tag">ПОДТВЕРЖДЕНИЕ IP СУДЕЙ</div>
+                <span class="badge" id="judge-ip-pending-count">0 ОЖИДАЮТ</span>
+            </div>
+            <div class="admin-panel-body no-pad">
+                <div style="overflow-x:auto">
+                    <table class="admin-table" id="judge-ip-requests-table">
+                        <thead>
+                            <tr>
+                                <th>Судья</th>
+                                <th>IP-адрес</th>
+                                <th>Запрос</th>
+                                <th>Статус</th>
+                                <th style="width:180px">Действия</th>
+                            </tr>
+                        </thead>
+                        <tbody id="judge-ip-requests-body">
+                            <tr><td colspan="5" class="empty-state">Загрузка...</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+        <div class="admin-panel">
+            <div class="admin-panel-head">
                 <div class="tag">УПРАВЛЕНИЕ СУДЬЯМИ</div>
                 <button class="btn primary sm" onclick="openJudgeModal()">+ СУДЬЯ</button>
             </div>

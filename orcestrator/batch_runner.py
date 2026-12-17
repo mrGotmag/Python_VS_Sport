@@ -7,10 +7,12 @@ from __future__ import annotations
 import json
 import logging
 import platform
+import shutil
 import subprocess
 import sys
 import threading
 import time
+import uuid
 try:
     import psutil
     HAS_PSUTIL = True
@@ -285,12 +287,17 @@ def run_batch(
     )
     isolated = settings.batch_isolated if isolated is None else isolated
 
-    if isolated and platform.system() == "Windows":
-        log.warning(
-            "isolated=True не поддерживается на Windows, "
-            "откат на последовательный прогон"
+    if not isolated:
+        crash.error("BATCH: небезопасный неизоляционный режим запрещен")
+        return _safe_stub(tests, "RUNNER_ERROR")
+
+    docker = shutil.which("docker")
+    if not docker:
+        crash.error(
+            "BATCH: Docker не найден; пользовательский код не запущен "
+            "в небезопасном режиме"
         )
-        isolated = False
+        return _safe_stub(tests, "RUNNER_ERROR")
 
     payload = json.dumps({
         "code": code,
@@ -356,6 +363,7 @@ def run_batch(
     monitor = None
 
     start_time = time.perf_counter()
+    container_name = f"contest-runner-{uuid.uuid4().hex}"
     try:
         popen_kwargs = dict(
             stdin=subprocess.PIPE,
@@ -363,17 +371,33 @@ def run_batch(
             stderr=subprocess.PIPE,
             text=True,
         )
-
         if platform.system() == "Windows":
             popen_kwargs["creationflags"] = (
                 subprocess.CREATE_NEW_PROCESS_GROUP | subprocess.CREATE_NO_WINDOW
             )
-        else:
-            popen_kwargs["start_new_session"] = True
-            popen_kwargs["preexec_fn"] = preexec
 
         proc = subprocess.Popen(
-            [sys.executable, "-I", "-c", runner],
+            [
+                docker,
+                "run",
+                "--rm",
+                "--name",
+                container_name,
+                "--network=none",
+                "--read-only",
+                "--security-opt=no-new-privileges",
+                "--cap-drop=ALL",
+                "--pids-limit=64",
+                f"--memory={max(64, memory_mb)}m",
+                f"--memory-swap={max(64, memory_mb)}m",
+                "--tmpfs",
+                "/tmp:rw,noexec,nosuid,size=16m",
+                settings.batch_sandbox_image,
+                "python",
+                "-I",
+                "-c",
+                runner,
+            ],
             **popen_kwargs,
         )
 
@@ -389,6 +413,14 @@ def run_batch(
             stdout, stderr = proc.communicate(input=payload, timeout=total_timeout)
         except subprocess.TimeoutExpired:
             _kill_process_tree(proc)
+            try:
+                subprocess.run(
+                    [docker, "rm", "-f", container_name],
+                    capture_output=True,
+                    timeout=5,
+                )
+            except (OSError, subprocess.SubprocessError):
+                pass
             try:
                 proc.communicate(timeout=2)
             except subprocess.TimeoutExpired:
@@ -418,6 +450,13 @@ def run_batch(
         return _safe_stub(tests, "MEMORY_LIMIT")
 
     total_elapsed_ms = (time.perf_counter() - start_time) * 1000.0
+
+    if proc.returncode == 137:
+        crash.warning(
+            "BATCH: контейнер завершился из-за лимита ресурсов rc=%d",
+            proc.returncode,
+        )
+        return _safe_stub(tests, "MEMORY_LIMIT")
 
     if proc.returncode != 0:
         crash.warning("BATCH: раннер упал rc=%d: %s", proc.returncode, (stderr or "")[:300])

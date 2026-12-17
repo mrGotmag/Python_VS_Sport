@@ -1,0 +1,24 @@
+{% extends "base.html" %}
+{% block title %}Ожидание подтверждения // Python vs Спорт{% endblock %}
+
+{% block head %}
+<link rel="stylesheet" href="/static/css/judge_ip_pending.css">
+{% endblock %}
+
+{% block content %}
+<canvas id="pending-matrix-canvas"></canvas>
+<main class="pending-wrap">
+    <div class="pending-card">
+        <div class="pending-spinner" aria-label="Ожидание"></div>
+        <div class="pending-tag">JUDGE IP VERIFICATION</div>
+        <h1>Ожидание подтверждения IP</h1>
+        <p id="pending-message">Администратор проверяет новый IP-адрес вашего устройства.</p>
+        <div class="pending-status" id="pending-status">
+            <span class="status-dot"></span>
+            ОЖИДАНИЕ АДМИНИСТРАТОРА
+        </div>
+        <a class="pending-back" href="/logout">← ВЕРНУТЬСЯ К ВХОДУ</a>
+    </div>
+</main>
+<script src="/static/js/judge_ip_pending.js"></script>
+{% endblock %}

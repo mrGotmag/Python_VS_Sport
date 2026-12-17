@@ -575,6 +575,17 @@
         margin-bottom:8px;letter-spacing:2px;
     }
     .waiting-text{font-size:12px;color:var(--muted);line-height:1.5}
+    .break-countdown{
+        display:flex;align-items:center;gap:12px;
+        margin-top:22px;padding:12px 18px;border:1px solid var(--line);
+        border-radius:10px;background:rgba(255,255,255,.04);
+        color:var(--muted);font-size:11px;letter-spacing:1px;
+    }
+    .break-countdown strong{
+        color:var(--amber);font-family:'Russo One',sans-serif;
+        font-size:24px;letter-spacing:2px;
+    }
+    .break-countdown strong.critical{color:var(--danger)}
 
     /* ====== TOAST ВЕРДИКТА ====== */
     .verdict-toast{

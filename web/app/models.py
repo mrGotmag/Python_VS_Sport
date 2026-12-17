@@ -1,5 +1,5 @@
 from datetime import datetime
-from sqlalchemy import String, DateTime, Integer, Boolean, ForeignKey, Text, Float
+from sqlalchemy import String, DateTime, Integer, Boolean, ForeignKey, Text, Float, UniqueConstraint
 from sqlalchemy.orm import DeclarativeBase, Mapped, mapped_column
 
 
@@ -113,13 +113,16 @@ class Submission(Base):
 
 class SportResult(Base):
     __tablename__ = "sport_results"
+    __table_args__ = (
+        UniqueConstraint("participant_id", "phase_id", name="uq_sport_result_participant_phase"),
+    )
     id: Mapped[int] = mapped_column(Integer, primary_key=True)
     team_id: Mapped[int] = mapped_column(ForeignKey("teams.id"))
     participant_id: Mapped[int | None] = mapped_column(ForeignKey("participants.id"), nullable=True)
 
     phase_id: Mapped[int | None] = mapped_column(ForeignKey("phases.id"), nullable=True)
     exercise_name: Mapped[str] = mapped_column(String(128))
-    attempts: Mapped[int] = mapped_column(Integer, default=0)
+    attempts: Mapped[float] = mapped_column(Float, default=0.0)
     created_at: Mapped[datetime] = mapped_column(DateTime, default=datetime.utcnow)
 
 
@@ -139,3 +142,16 @@ class Judge(Base):
     name: Mapped[str] = mapped_column(String(128))
     password_hash: Mapped[str] = mapped_column(String(255))
     created_at: Mapped[datetime] = mapped_column(DateTime, default=datetime.utcnow)
+
+
+class JudgeLoginIP(Base):
+    __tablename__ = "judge_login_ips"
+    __table_args__ = (
+        UniqueConstraint("judge_id", "ip_address", name="uq_judge_login_ip"),
+    )
+    id: Mapped[int] = mapped_column(Integer, primary_key=True)
+    judge_id: Mapped[int] = mapped_column(ForeignKey("judges.id"), nullable=False, index=True)
+    ip_address: Mapped[str] = mapped_column(String(45), nullable=False, index=True)
+    status: Mapped[str] = mapped_column(String(16), default="pending", nullable=False)
+    created_at: Mapped[datetime] = mapped_column(DateTime, default=datetime.utcnow)
+    approved_at: Mapped[datetime | None] = mapped_column(DateTime, nullable=True)

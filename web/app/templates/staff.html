@@ -12,16 +12,21 @@
             <div class="h-sub" style="margin-bottom: 4px;">// JUDGE_CONSOLE</div>
             <div class="judge-title">ПАНЕЛЬ СУДЬИ</div>
         </div>
-        <a href="/logout" class="btn-sm danger" style="padding: 8px 16px; font-size: 10px;">⏻ ВЫЙТИ</a>
+        <a href="/logout" class="judge-logout">
+            <span class="judge-logout-icon">⏻</span>
+            <span>ВЫЙТИ</span>
+        </a>
     </div>
 
     <!-- Панель управления -->
     <div class="control-panel">
         <div class="control-group">
             <div class="control-label">Спортивная дисциплина</div>
-            <select class="control-select" id="phase-select">
-                <option value="">Загрузка фаз...</option>
-            </select>
+            <div class="control-select-wrap">
+                <select class="control-select" id="phase-select" aria-label="Спортивная дисциплина">
+                    <option value="">Загрузка фаз...</option>
+                </select>
+            </div>
         </div>
 
         <div class="control-group" style="flex: 0 0 auto;">
@@ -57,5 +62,5 @@
     <span id="toast-message">Результат сохранён</span>
 </div>
 
-<script src="/static/js/staff.js"></script>
+<script src="/static/js/staff.js?v=6"></script>
 {% endblock %}

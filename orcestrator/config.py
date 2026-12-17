@@ -109,6 +109,7 @@ class Settings(BaseSettings):
     batch_max_forks: int = _get_int("BATCH_MAX_FORKS", 4)
     batch_extra_timeout_sec: float = _get_float("BATCH_EXTRA_TIMEOUT_SEC", 5.0)
     max_output_bytes: int = _get_int("MAX_OUTPUT_BYTES", 1_000_000)
+    batch_sandbox_image: str = _get_str("BATCH_SANDBOX_IMAGE", "python:3.12-slim")
 
     # ---------- проверка ----------
     check_strip_trailing: bool = _get_bool("CHECK_STRIP_TRAILING", True)

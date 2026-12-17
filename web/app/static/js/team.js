@@ -409,6 +409,8 @@ solve()`;
         const overlay = document.getElementById('waiting-overlay');
         const title = document.getElementById('waiting-title');
         const text = document.getElementById('waiting-text');
+        const breakCountdown = document.getElementById('break-countdown');
+        breakCountdown.style.display = 'none';
 
         if(!state.global.is_started){
             overlay.classList.add('show');
@@ -428,6 +430,7 @@ solve()`;
             overlay.classList.add('show');
             title.textContent = 'ПЕРЕРЫВ НА СПОРТ';
             text.textContent = state.global.phase_sport_name || 'Спортивное задание';
+            breakCountdown.style.display = 'flex';
         } else if(state.team.finished_at){
             overlay.classList.add('show');
             title.textContent = 'ЗАВЕРШЕНО';
@@ -650,22 +653,29 @@ solve()`;
 
     function updateTimer(){
         const timerEl = document.getElementById('timer-value');
+        const breakTimerEl = document.getElementById('break-timer-value');
 
         if(!state.global || state.global.phase_time_left <= 0){
             timerEl.textContent = '00:00';
             timerEl.classList.add('critical');
+            breakTimerEl.textContent = '00:00';
+            breakTimerEl.classList.add('critical');
             return;
         }
 
         const timeLeft = state.global.phase_time_left;
         const mins = Math.floor(timeLeft / 60);
         const secs = timeLeft % 60;
-        timerEl.textContent = `${String(mins).padStart(2, '0')}:${String(secs).padStart(2, '0')}`;
+        const formattedTime = `${String(mins).padStart(2, '0')}:${String(secs).padStart(2, '0')}`;
+        timerEl.textContent = formattedTime;
+        breakTimerEl.textContent = formattedTime;
 
         if(timeLeft < 60){
             timerEl.classList.add('critical');
+            breakTimerEl.classList.add('critical');
         } else {
             timerEl.classList.remove('critical');
+            breakTimerEl.classList.remove('critical');
         }
 
         state.global.phase_time_left = Math.max(0, timeLeft - 1);

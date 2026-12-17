@@ -10,6 +10,7 @@ from app.dependencies import get_current_judge
 from app.realtime import manager
 from app.web import templates
 from app.models import Participant, Phase, SportResult, Team
+import math
 
 router = APIRouter()
 
@@ -29,7 +30,7 @@ async def get_staff_sport_data(request: Request):
         phases = db.query(Phase).filter(Phase.type == "sport").order_by(Phase.order_index).all()
         participants = db.query(Participant).all()
         teams = {t.id: t.name for t in db.query(Team).all()}
-        results = db.query(SportResult).all()
+        results = db.query(SportResult).order_by(SportResult.id).all()
 
         return {
             "phases": [{"id": p.id, "sport_name": p.sport_name, "sport_direction": p.sport_direction} for p in phases],
@@ -49,17 +50,32 @@ async def save_staff_sport_result(request: Request):
         data = await request.json()
         participant_id = data.get("participant_id")
         phase_id = data.get("phase_id")
-        attempts = int(data.get("attempts", 0))
+        raw_attempts = data.get("attempts", 0)
+        if isinstance(raw_attempts, str):
+            raw_attempts = raw_attempts.strip().replace(",", ".")
+        try:
+            attempts = float(raw_attempts)
+        except (TypeError, ValueError, OverflowError):
+            raise HTTPException(400, "Результат должен быть числом")
+        if not math.isfinite(attempts):
+            raise HTTPException(400, "Результат должен быть конечным числом")
 
         participant = db.get(Participant, participant_id)
         if not participant: raise HTTPException(404, "Участник не найден")
 
         phase = db.get(Phase, phase_id)
         if not phase: raise HTTPException(404, "Фаза не найдена")
+        if phase.type != "sport":
+            raise HTTPException(400, "Результат можно сохранить только для спортивной фазы")
 
-        existing = db.query(SportResult).filter_by(participant_id=participant_id, phase_id=phase_id).first()
-        if existing:
-            existing.attempts = attempts
+        existing_rows = db.query(SportResult).filter_by(
+            participant_id=participant_id,
+            phase_id=phase_id,
+        ).order_by(SportResult.id.desc()).all()
+        if existing_rows:
+            existing_rows[0].attempts = attempts
+            for duplicate in existing_rows[1:]:
+                db.delete(duplicate)
         else:
             db.add(SportResult(
                 team_id=participant.team_id,

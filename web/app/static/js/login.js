@@ -74,6 +74,79 @@
     });
 
     // ====== ОТПРАВКА ======
+    let judgeApprovalTimer = null;
+
+    async function pollJudgeApproval(password){
+        const btn = document.getElementById('login-submit');
+        const icon = document.getElementById('btn-icon');
+        const text = document.getElementById('btn-text');
+        const status = document.getElementById('login-status');
+
+        if(judgeApprovalTimer) clearInterval(judgeApprovalTimer);
+
+        icon.textContent = '⟳';
+        icon.className = 'approval-spinner';
+        text.textContent = 'ОЖИДАНИЕ ПОДТВЕРЖДЕНИЯ';
+        btn.disabled = true;
+        btn.classList.add('approval-wait');
+        status.innerHTML = '<span class="prompt">&gt;</span> IP-адрес отправлен на подтверждение администратору';
+        status.className = 'term-line approval';
+
+        const formData = new FormData();
+        formData.set('password', password);
+
+        const checkStatus = async () => {
+            try{
+                const res = await fetch('/api/judge-ip/status', {
+                    method: 'POST',
+                    body: formData,
+                    credentials: 'same-origin'
+                });
+
+                if(res.ok){
+                    clearInterval(judgeApprovalTimer);
+                    judgeApprovalTimer = null;
+                    icon.textContent = '✓';
+                    icon.className = '';
+                    text.textContent = 'ПОДТВЕРЖДЕНО';
+                    status.innerHTML = '<span class="prompt">&gt;</span> доступ подтверждён ✓';
+                    status.className = 'term-line success';
+                    setTimeout(()=>{ window.location.href = '/staff'; }, 500);
+                    return 'approved';
+                }
+
+                let msg = '';
+                try{
+                    const err = await res.json();
+                    msg = err.detail || '';
+                } catch(_){}
+
+                if(res.status === 403 || msg.toLowerCase().includes('отклон')) {
+                    clearInterval(judgeApprovalTimer);
+                    judgeApprovalTimer = null;
+                    btn.disabled = false;
+                    btn.classList.remove('approval-wait');
+                    icon.textContent = '🔓';
+                    icon.className = '';
+                    text.textContent = 'ВОЙТИ В СИСТЕМУ';
+                    status.innerHTML = `<span class="prompt" style="color:var(--danger)">&gt;</span> ${msg || 'вход отклонён'}`;
+                    status.className = 'term-line error';
+                    input.classList.add('error');
+                    return 'rejected';
+                }
+                return 'pending';
+            } catch(err){
+                console.error(err);
+                return 'pending';
+            }
+        };
+
+        const firstStatus = await checkStatus();
+        if(firstStatus === 'pending'){
+            judgeApprovalTimer = setInterval(checkStatus, 2000);
+        }
+    }
+
     document.getElementById('login-form').addEventListener('submit', async function(e){
         e.preventDefault();
         const form = this;
@@ -81,6 +154,7 @@
         const icon = document.getElementById('btn-icon');
         const text = document.getElementById('btn-text');
         const status = document.getElementById('login-status');
+        const formData = new FormData(form);
 
         btn.disabled = true;
         icon.textContent = '⟳';
@@ -88,7 +162,6 @@
         status.innerHTML = '<span class="prompt">&gt;</span> аутентификация...';
 
         try{
-            const formData = new FormData(form);
             const res = await fetch('/api/login', {
                 method: 'POST',
                 body: formData,
@@ -111,10 +184,22 @@
             }
 
             let msg = 'неверный код · доступ запрещён';
+            let details = null;
             try{
                 const err = await res.json();
+                details = err.detail || null;
                 if(err.detail) msg = err.detail;
             } catch(_){}
+
+            if(res.status === 403 && (
+                msg.toLowerCase().includes('ожидает подтверждения') ||
+                msg.toLowerCase().includes('новый ip')
+            )) {
+                status.innerHTML = '<span class="prompt">&gt;</span> переход на страницу подтверждения IP...';
+                status.className = 'term-line approval';
+                setTimeout(()=>{ window.location.href = '/judge-ip-pending'; }, 300);
+                return;
+            }
 
             input.classList.add('error');
             status.innerHTML = `<span class="prompt" style="color:var(--danger)">&gt;</span> ${msg}`;

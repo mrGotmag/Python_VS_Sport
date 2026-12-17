@@ -4,6 +4,7 @@
         phases: [],
         tasks: [],
         judges: [],
+        judgeIPRequests: [],
         currentPhaseId: null,
         draggedPhase: null,
     };
@@ -22,6 +23,7 @@
             loadPhases(),
             loadTasks(),
             loadJudges(),
+            loadJudgeIPRequests(),
         ]);
     }
 
@@ -731,6 +733,72 @@
         }
     }
 
+    async function loadJudgeIPRequests(){
+        try{
+            const res = await fetch('/api/admin/judge-ip-requests');
+            state.judgeIPRequests = await res.json();
+            renderJudgeIPRequests();
+        } catch(err){
+            console.error(err);
+        }
+    }
+
+    function renderJudgeIPRequests(){
+        const body = document.getElementById('judge-ip-requests-body');
+        const pending = state.judgeIPRequests.filter(r => r.status === 'pending');
+        document.getElementById('judge-ip-pending-count').textContent =
+            `${pending.length} ОЖИДАЮТ`;
+
+        if(state.judgeIPRequests.length === 0){
+            body.innerHTML = '<tr><td colspan="5" class="empty-state">Заявок нет</td></tr>';
+            return;
+        }
+
+        body.innerHTML = state.judgeIPRequests.map(r => {
+            const date = new Date(r.created_at).toLocaleString('ru-RU');
+            let actions = '—';
+            if(r.status === 'pending'){
+                actions = `
+                    <button class="btn primary sm" onclick="approveJudgeIP(${r.id})">ПОДТВЕРДИТЬ</button>
+                    <button class="btn danger sm" onclick="rejectJudgeIP(${r.id})">ОТКЛОНИТЬ</button>
+                `;
+            }
+            return `
+                <tr>
+                    <td>${escapeHTML(r.judge_name)}</td>
+                    <td class="mono">${escapeHTML(r.ip_address)}</td>
+                    <td class="text-muted mono" style="font-size:11px">${date}</td>
+                    <td>${escapeHTML(r.status)}</td>
+                    <td>${actions}</td>
+                </tr>
+            `;
+        }).join('');
+    }
+
+    async function approveJudgeIP(id){
+        await postJudgeIPAction(id, 'approve', 'IP-адрес подтверждён');
+    }
+
+    async function rejectJudgeIP(id){
+        await postJudgeIPAction(id, 'reject', 'IP-адрес отклонён');
+    }
+
+    async function postJudgeIPAction(id, action, message){
+        try{
+            const res = await fetch(`/api/admin/judge-ip-requests/${id}/${action}`, {
+                method: 'POST'
+            });
+            if(!res.ok){
+                const data = await res.json();
+                throw new Error(data.detail || 'Ошибка');
+            }
+            await loadJudgeIPRequests();
+            toast(message, 'ok');
+        } catch(err){
+            toast('Ошибка: ' + err.message, 'err');
+        }
+    }
+
     function renderJudges(){
         const body = document.getElementById('judges-body');
         if(state.judges.length === 0){
@@ -865,7 +933,7 @@
         const protocol = location.protocol === 'https:' ? 'wss:' : 'ws:';
         const ws = new WebSocket(`${protocol}//${location.host}/ws`);
         ws.onmessage = (e) => {
-            if(e.data === 'update_rating' || e.data === 'timer_changed' || e.data === 'tasks_changed'){
+            if(e.data === 'update_rating' || e.data === 'timer_changed' || e.data === 'tasks_changed' || e.data === 'judge_ip_pending'){
                 loadAll();
             }
         };

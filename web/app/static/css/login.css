@@ -141,6 +141,12 @@
     .term-line.error{color:var(--danger)}
     .term-line.error .prompt{color:var(--danger);text-shadow:0 0 6px var(--danger)}
     .term-line.success{color:var(--accent)}
+    .login-btn.approval-wait{cursor:wait}
+    .login-btn .approval-spinner,
+    .approval-spinner{
+        display:inline-block;
+        animation:spin 1s linear infinite
+    }
 
     /* ====== КОМПАКТНАЯ ССЫЛКА ====== */
     .reg-link{display:inline-flex;align-items:center;gap:8px;color:var(--accent-2);

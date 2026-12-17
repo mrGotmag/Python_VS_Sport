@@ -1,7 +1,7 @@
     let state = {
         phases: [],
         participants: [],
-        results: {}, // { participant_id: attempts }
+        results: {}, // { phase_id: { participant_id: attempts } }
         currentPhaseId: null,
         currentDirection: 'more'
     };
@@ -26,7 +26,7 @@
         if (syncText) syncText.textContent = 'ОБНОВЛЕНИЕ...';
 
         try {
-            const res = await fetch('/api/staff/sport_data');
+            const res = await fetch('/api/staff/sport_data', { cache: 'no-store' });
             if (res.status === 401 || res.status === 403) {
                 window.location.href = '/';
                 return;
@@ -38,7 +38,8 @@
 
             state.results = {};
             (data.results || []).forEach(r => {
-                state.results[r.participant_id] = r.attempts;
+                if (!state.results[r.phase_id]) state.results[r.phase_id] = {};
+                state.results[r.phase_id][r.participant_id] = r.attempts;
             });
 
             renderPhaseSelect();
@@ -49,6 +50,8 @@
                     updateDirectionUI();
                 }
                 renderParticipants();
+            } else if (state.phases.length > 0) {
+                selectPhase(state.phases[0].id);
             }
 
             syncIndicator?.classList.remove('syncing');
@@ -81,7 +84,9 @@
 
     // ====== ВЫБОР ФАЗЫ ======
     function selectPhase(phaseId) {
-        state.currentPhaseId = phaseId;
+        state.currentPhaseId = Number(phaseId);
+        const select = document.getElementById('phase-select');
+        if (select) select.value = String(state.currentPhaseId);
         const phase = state.phases.find(p => p.id === phaseId);
         if (phase) {
             state.currentDirection = phase.sport_direction || 'more';
@@ -154,12 +159,13 @@
             return;
         }
 
+        const phaseResults = state.results[state.currentPhaseId] || {};
         grid.innerHTML = state.participants.map(p => {
-            const currentAttempts = state.results[p.id] ?? '';
+            const currentAttempts = phaseResults[p.id] ?? '';
             const hasScore = currentAttempts !== '';
 
             return `
-                <div class="participant-card" id="card-${p.id}">
+                <div class="participant-card" id="card-${p.id}" data-phase-id="${state.currentPhaseId}">
                     <div class="p-header">
                         <div>
                             <div class="p-name">${escapeHTML(p.name)}</div>
@@ -171,13 +177,17 @@
                     </div>
                     <div class="result-input-wrap">
                         <input
-                            type="number"
+                            type="text"
+                            inputmode="decimal"
                             class="result-input"
                             id="input-${p.id}"
+                            data-phase-id="${state.currentPhaseId}"
                             value="${currentAttempts}"
-                            placeholder="0"
-                            min="0"
+                            data-saved-value="${currentAttempts}"
+                            placeholder="Итоговый результат"
                             onkeydown="if(event.key==='Enter') saveResult(${p.id})"
+                            onchange="saveResult(${p.id})"
+                            onblur="saveResult(${p.id})"
                         >
                         <button class="save-btn" id="btn-${p.id}" onclick="saveResult(${p.id})" title="Сохранить">
                             💾
@@ -193,15 +203,20 @@
         const input = document.getElementById(`input-${participantId}`);
         const btn = document.getElementById(`btn-${participantId}`);
         const card = document.getElementById(`card-${participantId}`);
+        const savedPhaseId = Number(state.currentPhaseId);
         const attemptsStr = input.value.trim();
+        if (attemptsStr === String(input.dataset.savedValue ?? '').trim()) {
+            return;
+        }
 
         if (attemptsStr === '') {
             input.focus();
             return;
         }
 
-        const attempts = parseInt(attemptsStr);
-        if (isNaN(attempts) || attempts < 0) {
+        const normalizedAttempts = attemptsStr.replace(',', '.');
+        const attempts = Number(normalizedAttempts);
+        if (!Number.isFinite(attempts)) {
             showToast('Введите корректное число', true);
             return;
         }
@@ -216,23 +231,29 @@
                 headers: { 'Content-Type': 'application/json' },
                 body: JSON.stringify({
                     participant_id: participantId,
-                    phase_id: state.currentPhaseId,
+                    phase_id: savedPhaseId,
                     attempts: attempts
                 })
             });
 
             if (res.ok) {
                 // Успех
-                state.results[participantId] = attempts;
+                input.dataset.savedValue = attemptsStr;
+                if (!state.results[savedPhaseId]) {
+                    state.results[savedPhaseId] = {};
+                }
+                state.results[savedPhaseId][participantId] = attempts;
 
                 // Обновляем отображение текущего результата в карточке
-                const scoreDisplay = card.querySelector('.p-current-score');
-                scoreDisplay.textContent = attempts;
-                scoreDisplay.classList.remove('empty');
-
-                // Визуальный фидбек
-                card.classList.add('saved');
-                setTimeout(() => card.classList.remove('saved'), 1500);
+                if (Number(state.currentPhaseId) === savedPhaseId) {
+                    const scoreDisplay = card?.querySelector('.p-current-score');
+                    if (scoreDisplay) {
+                        scoreDisplay.textContent = attempts;
+                        scoreDisplay.classList.remove('empty');
+                    }
+                    card?.classList.add('saved');
+                    setTimeout(() => card?.classList.remove('saved'), 1500);
+                }
 
                 showToast(`Результат ${pName(participantId)} сохранён`);
             } else {

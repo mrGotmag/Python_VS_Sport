@@ -3,10 +3,10 @@ from fastapi.responses import HTMLResponse
 from fastapi.responses import RedirectResponse
 from fastapi import Request
 from sqlalchemy.orm import Session
-from app.security import decode_token
 from app.database import engine
 from app.web import templates
 from app.models import AdminUser, Team
+from app.security import decode_token
 
 router = APIRouter()
 
@@ -27,6 +27,15 @@ async def setup_page(request: Request):
 @router.get("/register", response_class=HTMLResponse)
 async def register_page(request: Request):
     return templates.TemplateResponse("register.html", {"request": request})
+
+
+@router.get("/judge-ip-pending", response_class=HTMLResponse)
+async def judge_ip_pending_page(request: Request):
+    pending_token = request.cookies.get("judge_pending")
+    payload = decode_token(pending_token) if pending_token else None
+    if not payload or payload.get("role") != "judge_pending":
+        return RedirectResponse("/")
+    return templates.TemplateResponse("judge_ip_pending.html", {"request": request})
 
 
 @router.get("/team", response_class=HTMLResponse)
